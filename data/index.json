@@ -1,5 +1,65 @@
 [
   {
+    "id": "2026-12-01-aws-project-c2-neurosymbolic-bug-hunting",
+    "slug": "aws-project-c2-combines-ai-with-automated-reasoning-to-find-rare-bugs",
+    "headline": "AWS launches Project C2 to find rare bugs AI models miss using neurosymbolic reasoning",
+    "published_at": "2026-11-30T22:30:00Z",
+    "category": "Coding Agents",
+    "organization": ["AWS", "Amazon"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-01-aws-kiro-shared-crews",
+    "slug": "aws-launches-shared-kiro-crews-self-learning-collaborative-ai-workspaces",
+    "headline": "AWS launches Shared Kiro Crews so coding agents learn from the whole team",
+    "published_at": "2026-11-30T22:30:00Z",
+    "category": "Coding Agents",
+    "organization": ["AWS", "Amazon"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-01-aws-quick-docs-sheets-slides",
+    "slug": "aws-quick-launches-agent-first-docs-sheets-slides-productivity-apps",
+    "headline": "AWS Quick launches agent-first Docs, Sheets and Slides with AI agents that edit alongside users",
+    "published_at": "2026-11-30T12:00:00Z",
+    "category": "Products",
+    "organization": ["AWS", "Amazon"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-01-datadog-bits-ai-autonomous-ops",
+    "slug": "datadog-bits-ai-makes-operations-fully-autonomous-with-ai-control-plane",
+    "headline": "Datadog makes operations fully autonomous with Bits AI and launches AI Control Plane",
+    "published_at": "2026-11-30T09:00:00Z",
+    "category": "Enterprise",
+    "organization": ["Datadog"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-01-google-antigravity-orchestrator-swarm-remote",
+    "slug": "google-antigravity-adds-orchestrator-swarm-and-remote-agents",
+    "headline": "Google Antigravity adds Orchestrator, /swarm and Remote Agents for long-horizon coding",
+    "published_at": "2026-11-30T00:00:00Z",
+    "category": "Coding Agents",
+    "organization": ["Google", "Google DeepMind"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-01-ace-waves-10m-funding",
+    "slug": "ace-waves-raises-10-million-for-agentic-customer-service",
+    "headline": "Ace Waves raises $10M to expand end-to-end agentic customer service in US and UK",
+    "published_at": "2026-11-30T09:00:00Z",
+    "category": "Funding",
+    "organization": ["Ace Waves"],
+    "verification_status": "confirmed",
+    "country_code": "lt"
+  },
+  {
     "id": "2026-11-30-google-halts-belgian-data-center",
     "slug": "google-halts-belgian-ai-data-center-construction-permit-dispute",
     "headline": "Google halts Belgian AI data centre construction after Wallonia orders stop over permit issues",
