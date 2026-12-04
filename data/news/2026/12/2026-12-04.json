@@ -1,1 +1,76 @@
-$(cat /tmp/news/2026-12-04.json)
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T05:10:33Z",
+  "key_agent_trends": [
+    "Coding agent startups raise massive rounds as revenue scales rapidly with enterprise adoption.",
+    "Inference and agent infrastructure companies secure multi-billion funding to support open-weight model production.",
+    "Enterprise platforms add agent identity and shared memory to enable governed multi-agent workflows.",
+    "Cloud providers emphasize trust, cost, and security layers as agents become primary infrastructure consumers.",
+    "Personal agents expand access while safety and liability questions intensify."
+  ],
+  "stories": [
+    {
+      "id": "2026-12-04-cognition-3b-78b-valuation",
+      "slug": "cognition-raises-over-3-billion-at-78-billion-valuation-for-devin",
+      "headline": "Cognition raises over $3B at $78B valuation for Devin coding agent",
+      "what_happened": "Cognition announced it raised more than $3 billion at a $78 billion valuation, led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures, and Avenir. This follows rounds at $26B in May and $48B in September. The company reports annualized revenue run rate grew from nearly $900M in September to over $1.4B, with daily merged Devin PRs up 95%. It launched Devin Bots and Devin Security 2.0; about 20% of sessions involve security work. Deployments include Citi (14,000 engineers), NVIDIA, Goldman Sachs, and others.",
+      "why_it_matters": "Signals explosive demand and valuation for specialized coding agents, with revenue growth justifying rapid capital raises and positioning Devin as a major enterprise tool alongside models like Claude Code and Codex.",
+      "organization": ["Cognition", "Founders Fund", "General Catalyst", "Lightspeed", "Khosla Ventures", "Avenir"],
+      "product": ["Devin", "Devin Bots", "Devin Security"],
+      "category": "Funding",
+      "tags": ["coding-agents", "funding", "enterprise", "security"],
+      "country": "United States",
+      "country_code": "us",
+      "published_at": "2026-12-03T13:00:00Z",
+      "discovered_at": "2026-12-04T05:10:33Z",
+      "source_name": "TechCrunch / Cognition",
+      "source_url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+      "official_url": "https://cognition.com/blog/cognition-at-78b",
+      "verification_status": "confirmed",
+      "confidence": "high",
+      "image_url": "https://cognition.com/images/cognition-at-78b/cover.png"
+    },
+    {
+      "id": "2026-12-04-baseten-3b-30b-valuation",
+      "slug": "baseten-raises-3-billion-series-g-at-up-to-30-billion-valuation",
+      "headline": "Baseten raises $3B Series G at up to $30B valuation for AI inference and agents",
+      "what_happened": "Baseten raised $3 billion in Series G across two tranches valuing it at $26B and $30B, led by Sands Capital and Altimeter Capital, with participation from Nvidia and others. ARR tripled since its June Series F ($13B valuation), with net dollar retention over 400% and enterprise business up 6x QoQ. The platform supports inference, routing, sandboxes for agents, and post-training for open-weight models. Customers include Canva, Cognition, Coinbase, Datadog, and HubSpot. Total raised exceeds $5B.",
+      "why_it_matters": "Underscores the infrastructure boom supporting agent and open-model production workloads, as inference costs and reliability become central to scaling agentic systems.",
+      "organization": ["Baseten", "Sands Capital", "Altimeter Capital", "Nvidia"],
+      "product": ["Baseten"],
+      "category": "Funding",
+      "tags": ["inference", "infrastructure", "funding", "open-weights"],
+      "country": "United States",
+      "country_code": "us",
+      "published_at": "2026-12-03T17:00:00Z",
+      "discovered_at": "2026-12-04T05:10:33Z",
+      "source_name": "Bloomberg / Baseten",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai",
+      "official_url": "https://www.baseten.co/blog/announcing-our-series-g/",
+      "verification_status": "confirmed",
+      "confidence": "high",
+      "image_url": "https://www.datocms-assets.com/104802/1796268518-blog.png?auto=format&w=1600"
+    },
+    {
+      "id": "2026-12-04-salesforce-agent-identity-memory",
+      "slug": "salesforce-introduces-agent-identity-and-agent-memory",
+      "headline": "Salesforce introduces Agent Identity and Agent Memory for enterprise agents",
+      "what_happened": "Salesforce announced Agent Identity and Agent Memory. Agent Identity assigns distinct identities with scoped access so agents cannot exceed employee permissions and actions are distinguishable. Agent Memory, built on Data 360, provides a shared knowledge graph and governed memory of facts, preferences, and learnings across agents, humans, and customers. Agent Memory is generally available now; Agent Identity reaches GA on December 8. Supports custom, partner agents, and assistants via APIs, SDKs, and MCP.",
+      "why_it_matters": "Provides essential governance and continuity for multi-agent enterprise deployments, reducing silos and enabling safer scaling of autonomous workflows in CRM and beyond.",
+      "organization": ["Salesforce"],
+      "product": ["Agent Identity", "Agent Memory", "Data 360"],
+      "category": "Enterprise",
+      "tags": ["identity", "memory", "governance", "crm"],
+      "country": "United States",
+      "country_code": "us",
+      "published_at": "2026-12-03T14:00:00Z",
+      "discovered_at": "2026-12-04T05:10:33Z",
+      "source_name": "Salesforce News / SiliconANGLE",
+      "source_url": "https://www.salesforce.com/news/stories/agent-identity-business-context/",
+      "official_url": "https://www.salesforce.com/news/stories/agent-identity-business-context/",
+      "verification_status": "confirmed",
+      "confidence": "high",
+      "image_url": "https://www.salesforce.com/news/wp-content/uploads/sites/3/2026/12/824_1126_T24_Salesforce-Brings-Context-Identity-and-Security-Together_v2_120126.jpg"
+    }
+  ]
+}

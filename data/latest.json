@@ -1,1 +1,5 @@
-$(cat /tmp/latest.json)
+{
+  "date": "2026-12-04",
+  "path": "data/news/2026/12/2026-12-04.json",
+  "story_count": 3
+}

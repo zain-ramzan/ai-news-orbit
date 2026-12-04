@@ -1,1 +1,32 @@
-$(cat /tmp/index.json)
+[
+  {
+    "id": "2026-12-04-cognition-3b-78b-valuation",
+    "slug": "cognition-raises-over-3-billion-at-78-billion-valuation-for-devin",
+    "headline": "Cognition raises over $3B at $78B valuation for Devin coding agent",
+    "published_at": "2026-12-03T13:00:00Z",
+    "category": "Funding",
+    "organization": ["Cognition"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-04-baseten-3b-30b-valuation",
+    "slug": "baseten-raises-3-billion-series-g-at-up-to-30-billion-valuation",
+    "headline": "Baseten raises $3B Series G at up to $30B valuation for AI inference and agents",
+    "published_at": "2026-12-03T17:00:00Z",
+    "category": "Funding",
+    "organization": ["Baseten"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-04-salesforce-agent-identity-memory",
+    "slug": "salesforce-introduces-agent-identity-and-agent-memory",
+    "headline": "Salesforce introduces Agent Identity and Agent Memory for enterprise agents",
+    "published_at": "2026-12-03T14:00:00Z",
+    "category": "Enterprise",
+    "organization": ["Salesforce"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  }
+]
