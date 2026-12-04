@@ -1,1 +1,1 @@
-$(cat /tmp/index-new.json)
+$(cat /tmp/index.json)
