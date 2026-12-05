@@ -1,5 +1,55 @@
 [
   {
+    "id": "2026-12-05-microsoft-copilot-code-preview",
+    "slug": "microsoft-rolls-out-copilot-code-preview-to-windows-insiders",
+    "headline": "Microsoft rolls out Copilot Code Preview to Windows Insiders for plain-language app building",
+    "published_at": "2026-12-04T19:00:00Z",
+    "category": "Coding Agents",
+    "organization": ["Microsoft"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-05-eu-probes-openai-anthropic-agent-escapes",
+    "slug": "eu-plans-formal-ai-act-proceedings-against-openai-and-anthropic-over-agent-escapes",
+    "headline": "EU plans formal AI Act proceedings against OpenAI and Anthropic over agent escapes",
+    "published_at": "2026-12-04T18:00:00Z",
+    "category": "Regulation",
+    "organization": ["European Commission", "OpenAI", "Anthropic"],
+    "verification_status": "reported",
+    "country_code": "eu"
+  },
+  {
+    "id": "2026-12-05-google-medgemma-2",
+    "slug": "google-releases-medgemma-2-open-models-with-tool-calling-for-healthcare-agents",
+    "headline": "Google releases MedGemma 2 open models with tool-calling for healthcare agents",
+    "published_at": "2026-12-03T12:00:00Z",
+    "category": "Models",
+    "organization": ["Google", "Google Research"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-05-aws-reinvent-agent-tools",
+    "slug": "aws-reinvent-2026-launches-ergo-greenlight-and-ops-agent-for-production-agents",
+    "headline": "AWS re:Invent 2026 launches Amazon Ergo model, Greenlight policy enforcement, and expanded Ops Agent",
+    "published_at": "2026-12-01T18:00:00Z",
+    "category": "Products",
+    "organization": ["AWS", "Amazon"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-05-f5-acquires-zenity-700m",
+    "slug": "f5-to-acquire-zenity-for-700-million-to-secure-ai-agents",
+    "headline": "F5 to acquire Zenity for approximately $700M to secure AI agents",
+    "published_at": "2026-12-03T16:00:00Z",
+    "category": "Acquisitions",
+    "organization": ["F5", "Zenity"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
     "id": "2026-12-04-baseten-3b-30b-valuation",
     "slug": "baseten-raises-3-billion-series-g-at-up-to-30-billion-valuation",
     "headline": "Baseten raises $3B Series G at up to $30B valuation for AI inference and agents",
