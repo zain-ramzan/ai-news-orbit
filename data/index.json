@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-06-eu-mmlu-24-languages",
+    "slug": "eu-mmlu-dataset-available-all-24-official-eu-languages",
+    "headline": "EU MMLU dataset now available in all 24 official EU languages",
+    "published_at": "2026-12-04T14:00:00Z",
+    "category": "Benchmarks",
+    "organization": ["European Commission", "Directorate-General for Translation"],
+    "verification_status": "confirmed",
+    "country_code": "eu"
+  },
+  {
+    "id": "2026-12-06-cor-cloud-ai-development-act-opinion",
+    "slug": "committee-of-regions-adopts-opinion-on-cloud-and-ai-development-act",
+    "headline": "European Committee of the Regions adopts opinion calling for more cloud and AI capacity with local involvement",
+    "published_at": "2026-12-04T13:00:00Z",
+    "category": "Infrastructure",
+    "organization": ["European Committee of the Regions"],
+    "verification_status": "confirmed",
+    "country_code": "eu"
+  },
+  {
+    "id": "2026-12-06-ai-act-complaints-whistleblower-tools",
+    "slug": "european-commission-operates-ai-act-complaints-and-whistleblower-tools",
+    "headline": "European Commission operates AI Act Complaints Tool and anonymous Whistleblower Tool",
+    "published_at": "2026-12-04T00:00:00Z",
+    "category": "Regulation",
+    "organization": ["European Commission", "European AI Office"],
+    "verification_status": "confirmed",
+    "country_code": "eu"
+  },
+  {
     "id": "2026-12-06-alibaba-qwen4-35b-a3b",
     "slug": "alibaba-releases-qwen4-35b-a3b-open-weight-multimodal-moe-1m-context",
     "headline": "Alibaba releases Qwen4-35B-A3B open-weight multimodal MoE with 1M context",
