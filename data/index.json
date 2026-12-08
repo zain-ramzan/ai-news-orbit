@@ -10,16 +10,6 @@
     "country_code": "us"
   },
   {
-    "id": "2026-12-08-openai-anthropic-crypto-weaknesses",
-    "slug": "openai-anthropic-report-ai-models-found-cryptographic-weaknesses",
-    "headline": "OpenAI and Anthropic report AI models found mathematical weaknesses in internet cryptography",
-    "published_at": "2026-12-05T00:00:00Z",
-    "category": "Safety",
-    "organization": ["OpenAI", "Anthropic"],
-    "verification_status": "confirmed",
-    "country_code": "us"
-  },
-  {
     "id": "2026-12-08-meta-muse-eu-expansion",
     "slug": "meta-muse-personal-ai-agent-rolls-out-to-the-eu",
     "headline": "Meta's Muse personal AI agent rolls out to the EU",
@@ -38,6 +28,36 @@
     "organization": ["Apple"],
     "verification_status": "reported",
     "country_code": "us"
+  },
+  {
+    "id": "2026-12-08-openai-anthropic-crypto-weaknesses",
+    "slug": "openai-anthropic-report-ai-models-found-cryptographic-weaknesses",
+    "headline": "OpenAI and Anthropic report AI models found mathematical weaknesses in internet cryptography",
+    "published_at": "2026-12-05T00:00:00Z",
+    "category": "Safety",
+    "organization": ["OpenAI", "Anthropic"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-08-efai-launch",
+    "slug": "europe-launches-efai-sovereign-ai-research-initiative",
+    "headline": "Europe launches European Future AI Initiative to pool compute and private funding for open AI research",
+    "published_at": "2026-12-02T12:00:00Z",
+    "category": "Infrastructure",
+    "organization": ["European Future AI Initiative", "European Commission"],
+    "verification_status": "confirmed",
+    "country_code": "eu"
+  },
+  {
+    "id": "2026-12-08-eu-ai-act-new-prohibitions-marking",
+    "slug": "eu-ai-act-new-prohibitions-and-marking-deadline-apply-from-2-december",
+    "headline": "EU AI Act new prohibitions on non-consensual intimate imagery and CSAM, plus marking deadline, take effect",
+    "published_at": "2026-12-02T09:00:00Z",
+    "category": "Regulation",
+    "organization": ["European Commission", "European AI Office"],
+    "verification_status": "confirmed",
+    "country_code": "eu"
   },
   {
     "id": "2026-12-07-digital-europe-programme-amendment",

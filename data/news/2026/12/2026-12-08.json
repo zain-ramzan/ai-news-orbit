@@ -1,11 +1,11 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T05:20:00Z",
+  "generated_at": "2026-12-08T06:18:00Z",
   "key_agent_trends": [
-    "Leading AI companies form a working group to advance interoperable context standards for agents.",
-    "Frontier models uncover cryptographic weaknesses, accelerating post-quantum migration under government oversight.",
-    "Personal AI agents expand into the EU amid ongoing regulatory engagement.",
-    "Platforms explore agent-centric distribution models beyond traditional app stores."
+    "EU AI Act new prohibitions on non-consensual intimate imagery and CSAM generation take effect, with end of marking grace period.",
+    "European Future AI Initiative launches to pool public compute and private funding for open sovereign AI research.",
+    "Major European companies form Tech Creators coalition to advance industrial AI projects including agents and hyperscale compute.",
+    "Personal AI agents expand into the EU amid ongoing regulatory engagement."
   ],
   "stories": [
     {
@@ -85,6 +85,47 @@
       "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
       "verification_status": "reported",
       "confidence": "medium"
+    },
+    {
+      "id": "2026-12-08-eu-ai-act-new-prohibitions-marking",
+      "slug": "eu-ai-act-new-prohibitions-and-marking-deadline-apply-from-2-december",
+      "headline": "EU AI Act new prohibitions on non-consensual intimate imagery and CSAM, plus marking deadline, take effect",
+      "what_happened": "From 2 December 2026, two new prohibitions under the EU AI Act as amended by Regulation (EU) 2026/1744 apply: AI systems that generate or manipulate realistic intimate or sexually explicit content of identifiable persons without explicit consent, and systems that generate child sexual abuse material. The transitional period also ends for providers of generative AI systems placed on the market before 2 August 2026 to mark synthetic content in a machine-readable, detectable format under Article 50(2). High-risk obligations remain deferred to 2027-2028.",
+      "why_it_matters": "Strengthens protections against harmful generative AI uses while enforcing transparency on existing systems, with the highest fines for prohibited practices, as the AI Office and national authorities enforce the Act.",
+      "organization": ["European Commission", "European AI Office"],
+      "product": [],
+      "category": "Regulation",
+      "tags": ["regulation", "ai-act", "prohibitions", "transparency", "safety"],
+      "country": "European Union",
+      "country_code": "eu",
+      "published_at": "2026-12-02T09:00:00Z",
+      "discovered_at": "2026-12-08T06:18:00Z",
+      "source_name": "Special Secretariat of Artificial Intelligence & Data Governance (Greece)",
+      "source_url": "https://ai.gov.gr/en/announcements/eu-ai-act-new-prohibitions-and-mandatory-marking-of-ai-generated-content-for-all-systems-apply-from-2-december/",
+      "official_url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+      "verification_status": "confirmed",
+      "confidence": "high",
+      "image_url": "https://ai.gov.gr/wp-content/uploads/2026/12/EUAIACT-Dec2-Milestone-all-announcement.png"
+    },
+    {
+      "id": "2026-12-08-efai-launch",
+      "slug": "europe-launches-efai-sovereign-ai-research-initiative",
+      "headline": "Europe launches European Future AI Initiative to pool compute and private funding for open AI research",
+      "what_happened": "On 2 December 2026 at the Tech Creators Summit in Paris, Finland, France, Germany, Italy, Luxembourg, the Netherlands, Poland and the European Commission launched the European Future AI Initiative (EFAI). It is a public-private venture to build an open, non-profit AI research lab focused on next-generation architectures including physical world models. Initial resources exceed €1 billion, with private partners including Schwarz Digits and AMD committing over €800 million over five years, plus planned access to 100 million GPU hours annually from public infrastructure. It will operate via an EDIC and a Societas Europaea lab.",
+      "why_it_matters": "Advances European tech sovereignty by pooling resources for long-term open research beyond private venture timescales, aiming to anchor talent and generate spin-offs in Europe.",
+      "organization": ["European Future AI Initiative", "European Commission"],
+      "product": [],
+      "category": "Infrastructure",
+      "tags": ["infrastructure", "sovereign-ai", "research", "compute", "public-private"],
+      "country": "European Union",
+      "country_code": "eu",
+      "published_at": "2026-12-02T12:00:00Z",
+      "discovered_at": "2026-12-08T06:18:00Z",
+      "source_name": "Élysée",
+      "source_url": "https://www.elysee.fr/en/emmanuel-macron/2026/12/02/europe-launches-efai-a-landmark-public-private-venture-to-pioneer-sovereign-ai-research",
+      "official_url": "https://www.elysee.fr/en/emmanuel-macron/2026/12/02/europe-launches-efai-a-landmark-public-private-venture-to-pioneer-sovereign-ai-research",
+      "verification_status": "confirmed",
+      "confidence": "high"
     }
   ]
 }
