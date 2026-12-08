@@ -1,1 +1,52 @@
-PLACEHOLDER_INDEX
+[
+  {
+    "id": "2026-12-08-interoperable-context-working-group",
+    "slug": "nvidia-microsoft-openai-notion-launch-interoperable-context-for-ai-agents",
+    "headline": "Nvidia, Microsoft, OpenAI and Notion form Interoperable Context working group for AI agents",
+    "published_at": "2026-12-07T16:30:00Z",
+    "category": "Protocols",
+    "organization": ["Nvidia", "Microsoft", "OpenAI", "Notion"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-08-openai-anthropic-crypto-weaknesses",
+    "slug": "openai-anthropic-report-ai-models-found-cryptographic-weaknesses",
+    "headline": "OpenAI and Anthropic report AI models found mathematical weaknesses in internet cryptography",
+    "published_at": "2026-12-05T00:00:00Z",
+    "category": "Safety",
+    "organization": ["OpenAI", "Anthropic"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-08-meta-muse-eu-expansion",
+    "slug": "meta-muse-personal-ai-agent-rolls-out-to-the-eu",
+    "headline": "Meta's Muse personal AI agent rolls out to the EU",
+    "published_at": "2026-12-07T12:49:00Z",
+    "category": "Products",
+    "organization": ["Meta"],
+    "verification_status": "reported",
+    "country_code": "eu"
+  },
+  {
+    "id": "2026-12-08-apple-ai-agent-app-store-report",
+    "slug": "bloomberg-reports-apple-exploring-ai-agent-app-store-model",
+    "headline": "Bloomberg reports Apple discussing an App Store for AI agents",
+    "published_at": "2026-12-06T19:11:00Z",
+    "category": "Products",
+    "organization": ["Apple"],
+    "verification_status": "reported",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-07-digital-europe-programme-amendment",
+    "slug": "digital-europe-programme-amended-for-open-source-ai-stack-and-sovereign-capacity",
+    "headline": "European Commission amends Digital Europe Programme to support open-source AI stack and sovereign AI",
+    "published_at": "2026-12-04T12:00:00Z",
+    "category": "Infrastructure",
+    "organization": ["European Commission"],
+    "verification_status": "confirmed",
+    "country_code": "eu"
+  }
+]
