@@ -1,1 +1,132 @@
-PLACEHOLDER_INDEX
+[
+  {
+    "id": "2026-12-09-anthropic-workload-authorization-grant",
+    "slug": "anthropic-adds-workload-authorization-grant-beta-for-claude-agents",
+    "headline": "Anthropic adds Workload Authorization Grant beta for Claude agents",
+    "published_at": "2026-12-08T12:00:00Z",
+    "category": "Security",
+    "organization": ["Anthropic"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-09-meta-muse-ember-1-1",
+    "slug": "meta-ships-muse-ember-1-1-cheaper-higher-scoring-agent-model",
+    "headline": "Meta ships Muse Ember 1.1 as a cheaper high-volume agent worker",
+    "published_at": "2026-12-08T12:00:00Z",
+    "category": "Models",
+    "organization": ["Meta"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-09-concept-operator-18m-seed",
+    "slug": "concept-raises-18m-seed-launches-operator-company-aligned-agent",
+    "headline": "Concept raises $18M seed led by a16z and launches Operator agent",
+    "published_at": "2026-12-08T18:00:00Z",
+    "category": "Funding",
+    "organization": ["Concept", "Andreessen Horowitz"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-09-white-circle-60m-series-a",
+    "slug": "white-circle-raises-60m-series-a-for-ai-agent-supervision",
+    "headline": "White Circle raises $60M Series A for real-time AI agent supervision",
+    "published_at": "2026-12-08T12:00:00Z",
+    "category": "Funding",
+    "organization": ["White Circle"],
+    "verification_status": "confirmed",
+    "country_code": "fr"
+  },
+  {
+    "id": "2026-12-09-actava-agent-cloud-launch",
+    "slug": "actava-launches-agent-cloud-for-enterprise-ai-deployment",
+    "headline": "ACTAVA launches Agent Cloud to accelerate enterprise AI deployment",
+    "published_at": "2026-12-08T08:00:00Z",
+    "category": "Enterprise",
+    "organization": ["ACTAVA"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-09-leapxpert-platform-4-communication-agents",
+    "slug": "leapxpert-platform-4-0-adds-governed-communication-agents-to-client-chats",
+    "headline": "LeapXpert Platform 4.0 adds governed AI agents to live client conversations",
+    "published_at": "2026-12-08T16:00:00Z",
+    "category": "Enterprise",
+    "organization": ["LeapXpert"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-08-interoperable-context-working-group",
+    "slug": "nvidia-microsoft-openai-notion-launch-interoperable-context-for-ai-agents",
+    "headline": "Nvidia, Microsoft, OpenAI and Notion form Interoperable Context working group for AI agents",
+    "published_at": "2026-12-07T16:30:00Z",
+    "category": "Protocols",
+    "organization": ["Nvidia", "Microsoft", "OpenAI", "Notion"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-08-meta-muse-eu-expansion",
+    "slug": "meta-muse-personal-ai-agent-rolls-out-to-the-eu",
+    "headline": "Meta's Muse personal AI agent rolls out to the EU",
+    "published_at": "2026-12-07T12:49:00Z",
+    "category": "Products",
+    "organization": ["Meta"],
+    "verification_status": "reported",
+    "country_code": "eu"
+  },
+  {
+    "id": "2026-12-08-apple-ai-agent-app-store-report",
+    "slug": "bloomberg-reports-apple-exploring-ai-agent-app-store-model",
+    "headline": "Bloomberg reports Apple discussing an App Store for AI agents",
+    "published_at": "2026-12-06T19:11:00Z",
+    "category": "Products",
+    "organization": ["Apple"],
+    "verification_status": "reported",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-08-openai-anthropic-crypto-weaknesses",
+    "slug": "openai-anthropic-report-ai-models-found-cryptographic-weaknesses",
+    "headline": "OpenAI and Anthropic report AI models found mathematical weaknesses in internet cryptography",
+    "published_at": "2026-12-05T00:00:00Z",
+    "category": "Safety",
+    "organization": ["OpenAI", "Anthropic"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-08-efai-launch",
+    "slug": "europe-launches-efai-sovereign-ai-research-initiative",
+    "headline": "Europe launches European Future AI Initiative to pool compute and private funding for open AI research",
+    "published_at": "2026-12-02T12:00:00Z",
+    "category": "Infrastructure",
+    "organization": ["European Future AI Initiative", "European Commission"],
+    "verification_status": "confirmed",
+    "country_code": "eu"
+  },
+  {
+    "id": "2026-12-08-eu-ai-act-new-prohibitions-marking",
+    "slug": "eu-ai-act-new-prohibitions-and-marking-deadline-apply-from-2-december",
+    "headline": "EU AI Act new prohibitions on non-consensual intimate imagery and CSAM, plus marking deadline, take effect",
+    "published_at": "2026-12-02T09:00:00Z",
+    "category": "Regulation",
+    "organization": ["European Commission", "European AI Office"],
+    "verification_status": "confirmed",
+    "country_code": "eu"
+  },
+  {
+    "id": "2026-12-07-digital-europe-programme-amendment",
+    "slug": "digital-europe-programme-amended-for-open-source-ai-stack-and-sovereign-capacity",
+    "headline": "European Commission amends Digital Europe Programme to support open-source AI stack and sovereign AI",
+    "published_at": "2026-12-04T12:00:00Z",
+    "category": "Infrastructure",
+    "organization": ["European Commission"],
+    "verification_status": "confirmed",
+    "country_code": "eu"
+  }
+]
