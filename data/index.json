@@ -1,1 +1,222 @@
-PLACEHOLDER_INDEX
+[
+  {
+    "id": "2026-12-10-latentworlds-31m-seed-physical-ai",
+    "slug": "latentworlds-raises-31m-seed-for-physical-ai-data-infrastructure",
+    "headline": "LatentWorlds raises $31M seed for physical AI data infrastructure",
+    "published_at": "2026-12-09T15:00:00Z",
+    "category": "Funding",
+    "organization": ["LatentWorlds"],
+    "verification_status": "confirmed",
+    "country_code": "nl"
+  },
+  {
+    "id": "2026-12-10-trame-labs-4m-ai-finance",
+    "slug": "trame-labs-raises-4m-for-ai-finance-engineer",
+    "headline": "Trame Labs raises $4M for autonomous AI Finance Engineer",
+    "published_at": "2026-12-09T09:00:00Z",
+    "category": "Funding",
+    "organization": ["Trame Labs"],
+    "verification_status": "confirmed",
+    "country_code": "fr"
+  },
+  {
+    "id": "2026-12-10-eu-quality-jobs-act-ai-workplace",
+    "slug": "leaked-draft-quality-jobs-act-restricts-ai-firing-and-brain-data",
+    "headline": "Leaked Quality Jobs Act draft would ban AI from final firing decisions and restrict brain data processing",
+    "published_at": "2026-12-09T12:00:00Z",
+    "category": "Regulation",
+    "organization": ["European Commission"],
+    "verification_status": "reported",
+    "country_code": "eu"
+  },
+  {
+    "id": "2026-12-10-hellobill-4-1m-ai-bills-agent",
+    "slug": "hellobill-emerges-with-4-1m-for-ai-household-bills-agent",
+    "headline": "helloBill emerges from stealth with €4.1M for AI household bills agent",
+    "published_at": "2026-12-08T09:00:00Z",
+    "category": "Funding",
+    "organization": ["helloBill", "GoCardless"],
+    "verification_status": "confirmed",
+    "country_code": "gb"
+  },
+  {
+    "id": "2026-12-10-google-gemini-agent-global-minis",
+    "slug": "google-rolls-out-gemini-agent-globally-with-minis-and-claude-models",
+    "headline": "Google expands Gemini agent globally with specialized minis and multi-model support",
+    "published_at": "2026-12-09T12:00:00Z",
+    "category": "Products",
+    "organization": ["Google", "Anthropic"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-10-ibm-aws-transformation-group",
+    "slug": "ibm-and-aws-launch-transformation-group-for-certified-ai-agents",
+    "headline": "IBM and AWS launch Transformation Group to scale certified AI agents and quantum-safe foundations",
+    "published_at": "2026-12-09T08:00:00Z",
+    "category": "Enterprise",
+    "organization": ["IBM", "AWS"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-10-agentphone-4-5m-seed",
+    "slug": "agentphone-raises-4-5m-to-give-ai-agents-phone-numbers",
+    "headline": "AgentPhone raises $4.5M seed to give AI agents their own phone numbers",
+    "published_at": "2026-12-09T15:25:00Z",
+    "category": "Funding",
+    "organization": ["AgentPhone"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-10-encore-cloud-sdk-funding",
+    "slug": "encore-raises-seed-plus-and-launches-open-source-cloud-sdk-for-coding-agents",
+    "headline": "Encore raises ~€6M and launches open-source Cloud SDK for AI coding agents",
+    "published_at": "2026-12-09T13:00:00Z",
+    "category": "Coding Agents",
+    "organization": ["Encore"],
+    "verification_status": "confirmed",
+    "country_code": "se"
+  },
+  {
+    "id": "2026-12-10-ibm-cuga-agents-wake-up",
+    "slug": "ibm-research-describes-cuga-agents-that-wake-up-act-and-report",
+    "headline": "IBM Research details CUGA agents that wake up on triggers, act and report back",
+    "published_at": "2026-12-09T12:00:00Z",
+    "category": "Frameworks",
+    "organization": ["IBM Research"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-09-anthropic-workload-authorization-grant",
+    "slug": "anthropic-adds-workload-authorization-grant-beta-for-claude-agents",
+    "headline": "Anthropic adds Workload Authorization Grant beta for Claude agents",
+    "published_at": "2026-12-08T12:00:00Z",
+    "category": "Security",
+    "organization": ["Anthropic"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-09-meta-muse-ember-1-1",
+    "slug": "meta-ships-muse-ember-1-1-cheaper-higher-scoring-agent-model",
+    "headline": "Meta ships Muse Ember 1.1 as a cheaper high-volume agent worker",
+    "published_at": "2026-12-08T12:00:00Z",
+    "category": "Models",
+    "organization": ["Meta"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-09-concept-operator-18m-seed",
+    "slug": "concept-raises-18m-seed-launches-operator-company-aligned-agent",
+    "headline": "Concept raises $18M seed led by a16z and launches Operator agent",
+    "published_at": "2026-12-08T18:00:00Z",
+    "category": "Funding",
+    "organization": ["Concept", "Andreessen Horowitz"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-09-white-circle-60m-series-a",
+    "slug": "white-circle-raises-60m-series-a-for-ai-agent-supervision",
+    "headline": "White Circle raises $60M Series A for real-time AI agent supervision",
+    "published_at": "2026-12-08T12:00:00Z",
+    "category": "Funding",
+    "organization": ["White Circle"],
+    "verification_status": "confirmed",
+    "country_code": "fr"
+  },
+  {
+    "id": "2026-12-09-actava-agent-cloud-launch",
+    "slug": "actava-launches-agent-cloud-for-enterprise-ai-deployment",
+    "headline": "ACTAVA launches Agent Cloud to accelerate enterprise AI deployment",
+    "published_at": "2026-12-08T08:00:00Z",
+    "category": "Enterprise",
+    "organization": ["ACTAVA"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-09-leapxpert-platform-4-communication-agents",
+    "slug": "leapxpert-platform-4-0-adds-governed-communication-agents-to-client-chats",
+    "headline": "LeapXpert Platform 4.0 adds governed AI agents to live client conversations",
+    "published_at": "2026-12-08T16:00:00Z",
+    "category": "Enterprise",
+    "organization": ["LeapXpert"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-08-interoperable-context-working-group",
+    "slug": "nvidia-microsoft-openai-notion-launch-interoperable-context-for-ai-agents",
+    "headline": "Nvidia, Microsoft, OpenAI and Notion form Interoperable Context working group for AI agents",
+    "published_at": "2026-12-07T16:30:00Z",
+    "category": "Protocols",
+    "organization": ["Nvidia", "Microsoft", "OpenAI", "Notion"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-08-meta-muse-eu-expansion",
+    "slug": "meta-muse-personal-ai-agent-rolls-out-to-the-eu",
+    "headline": "Meta's Muse personal AI agent rolls out to the EU",
+    "published_at": "2026-12-07T12:49:00Z",
+    "category": "Products",
+    "organization": ["Meta"],
+    "verification_status": "reported",
+    "country_code": "eu"
+  },
+  {
+    "id": "2026-12-08-apple-ai-agent-app-store-report",
+    "slug": "bloomberg-reports-apple-exploring-ai-agent-app-store-model",
+    "headline": "Bloomberg reports Apple discussing an App Store for AI agents",
+    "published_at": "2026-12-06T19:11:00Z",
+    "category": "Products",
+    "organization": ["Apple"],
+    "verification_status": "reported",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-08-openai-anthropic-crypto-weaknesses",
+    "slug": "openai-anthropic-report-ai-models-found-cryptographic-weaknesses",
+    "headline": "OpenAI and Anthropic report AI models found mathematical weaknesses in internet cryptography",
+    "published_at": "2026-12-05T00:00:00Z",
+    "category": "Safety",
+    "organization": ["OpenAI", "Anthropic"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-08-efai-launch",
+    "slug": "europe-launches-efai-sovereign-ai-research-initiative",
+    "headline": "Europe launches European Future AI Initiative to pool compute and private funding for open AI research",
+    "published_at": "2026-12-02T12:00:00Z",
+    "category": "Infrastructure",
+    "organization": ["European Future AI Initiative", "European Commission"],
+    "verification_status": "confirmed",
+    "country_code": "eu"
+  },
+  {
+    "id": "2026-12-08-eu-ai-act-new-prohibitions-marking",
+    "slug": "eu-ai-act-new-prohibitions-and-marking-deadline-apply-from-2-december",
+    "headline": "EU AI Act new prohibitions on non-consensual intimate imagery and CSAM, plus marking deadline, take effect",
+    "published_at": "2026-12-02T09:00:00Z",
+    "category": "Regulation",
+    "organization": ["European Commission", "European AI Office"],
+    "verification_status": "confirmed",
+    "country_code": "eu"
+  },
+  {
+    "id": "2026-12-07-digital-europe-programme-amendment",
+    "slug": "digital-europe-programme-amended-for-open-source-ai-stack-and-sovereign-capacity",
+    "headline": "European Commission amends Digital Europe Programme to support open-source AI stack and sovereign AI",
+    "published_at": "2026-12-04T12:00:00Z",
+    "category": "Infrastructure",
+    "organization": ["European Commission"],
+    "verification_status": "confirmed",
+    "country_code": "eu"
+  }
+]
