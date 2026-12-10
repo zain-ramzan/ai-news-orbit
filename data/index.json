@@ -1,5 +1,55 @@
 [
   {
+    "id": "2026-12-10-google-gemini-agent-global-minis",
+    "slug": "google-rolls-out-gemini-agent-globally-with-minis-and-claude-models",
+    "headline": "Google expands Gemini agent globally with specialized minis and multi-model support",
+    "published_at": "2026-12-09T12:00:00Z",
+    "category": "Products",
+    "organization": ["Google", "Anthropic"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-10-ibm-aws-transformation-group",
+    "slug": "ibm-and-aws-launch-transformation-group-for-certified-ai-agents",
+    "headline": "IBM and AWS launch Transformation Group to scale certified AI agents and quantum-safe foundations",
+    "published_at": "2026-12-09T08:00:00Z",
+    "category": "Enterprise",
+    "organization": ["IBM", "AWS"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-10-agentphone-4-5m-seed",
+    "slug": "agentphone-raises-4-5m-to-give-ai-agents-phone-numbers",
+    "headline": "AgentPhone raises $4.5M seed to give AI agents their own phone numbers",
+    "published_at": "2026-12-09T15:25:00Z",
+    "category": "Funding",
+    "organization": ["AgentPhone"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-10-encore-cloud-sdk-funding",
+    "slug": "encore-raises-seed-plus-and-launches-open-source-cloud-sdk-for-coding-agents",
+    "headline": "Encore raises ~€6M and launches open-source Cloud SDK for AI coding agents",
+    "published_at": "2026-12-09T13:00:00Z",
+    "category": "Coding Agents",
+    "organization": ["Encore"],
+    "verification_status": "confirmed",
+    "country_code": "se"
+  },
+  {
+    "id": "2026-12-10-ibm-cuga-agents-wake-up",
+    "slug": "ibm-research-describes-cuga-agents-that-wake-up-act-and-report",
+    "headline": "IBM Research details CUGA agents that wake up on triggers, act and report back",
+    "published_at": "2026-12-09T12:00:00Z",
+    "category": "Frameworks",
+    "organization": ["IBM Research"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
     "id": "2026-12-09-anthropic-workload-authorization-grant",
     "slug": "anthropic-adds-workload-authorization-grant-beta-for-claude-agents",
     "headline": "Anthropic adds Workload Authorization Grant beta for Claude agents",
