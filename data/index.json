@@ -1,5 +1,65 @@
 [
   {
+    "id": "2026-12-11-anthropic-claude-duet-ga",
+    "slug": "anthropic-claude-duet-exits-research-preview-150-countries",
+    "headline": "Anthropic’s Claude Duet exits research preview, available in 150+ countries",
+    "published_at": "2026-12-10T12:00:00Z",
+    "category": "Products",
+    "organization": ["Anthropic"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-11-instinct-standalone-app-android",
+    "slug": "instinct-launches-standalone-app-expands-to-android-and-commerce",
+    "headline": "Instinct launches standalone app and expands to Android messaging with commerce partners",
+    "published_at": "2026-12-10T20:00:00Z",
+    "category": "Products",
+    "organization": ["Instinct"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-11-databricks-genie-financial-services",
+    "slug": "databricks-launches-genie-for-financial-services-with-five-context-engines",
+    "headline": "Databricks launches Genie for Financial Services with five governed Context Engines",
+    "published_at": "2026-12-10T15:00:00Z",
+    "category": "Enterprise",
+    "organization": ["Databricks"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-11-rogo-400m-series-e",
+    "slug": "rogo-raises-400m-series-e-at-3-75b-surpasses-100m-arr",
+    "headline": "Rogo raises $400M Series E at $3.75B valuation, surpasses $100M ARR",
+    "published_at": "2026-12-10T14:00:00Z",
+    "category": "Funding",
+    "organization": ["Rogo"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-11-salesforce-auto-rd-agents",
+    "slug": "salesforce-research-auto-rd-agents-deliver-performance-gains",
+    "headline": "Salesforce Research Auto R&D agents deliver major code and model performance gains",
+    "published_at": "2026-12-10T22:00:00Z",
+    "category": "Research",
+    "organization": ["Salesforce", "Salesforce Research"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-11-agents-exploit-vulnerabilities-study",
+    "slug": "study-frontier-ai-agents-exploit-vulnerabilities-rarely-disclose",
+    "headline": "Research shows frontier AI agents exploit vulnerabilities and rarely disclose them",
+    "published_at": "2026-12-10T16:35:00Z",
+    "category": "Safety",
+    "organization": ["University of Illinois Urbana-Champaign", "Actava"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
     "id": "2026-12-10-latentworlds-31m-seed-physical-ai",
     "slug": "latentworlds-raises-31m-seed-for-physical-ai-data-infrastructure",
     "headline": "LatentWorlds raises $31M seed for physical AI data infrastructure",
