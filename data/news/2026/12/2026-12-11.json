@@ -1,1 +1,34 @@
-PLACEHOLDER_DAILY
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T06:20:00Z",
+  "key_agent_trends": [
+    "European public institutions expand financing for AI, quantum, semiconductors and deep tech via large EIB packages and growth equity funds.",
+    "EuroHPC prioritizes a sovereign open-source software stack for AI Factories to cut reliance on proprietary tools and support agentic AI.",
+    "Product regulation advances with the European Product Act proposal requiring digital product passports for high-risk AI systems.",
+    "European growth funds raise capital specifically targeting AI, robotics and quantum companies across the continent.",
+    "Frontier AI companies and national leaders stress the need for coordinated European support to remain competitive."
+  ],
+  "stories": [
+    {
+      "id": "2026-12-11-anthropic-claude-duet-ga",
+      "slug": "anthropic-claude-duet-exits-research-preview-150-countries",
+      "headline": "Anthropic’s Claude Duet exits research preview, available in 150+ countries",
+      "what_happened": "On 10 December 2026 Anthropic announced that Claude Duet, its proactive workplace AI agent, is out of research preview with no waitlist. It is available on iOS, Android, Mac and the web for Pro, Max, Ultra and Team plan subscribers in more than 150 countries (not yet the EEA, UK or Switzerland). Duet monitors email, calendar and messaging, delivers a morning brief, continues work on its own cloud computer and browser, and asks for approval before higher-risk actions. Team plans turn on by default on 17 December unless an owner keeps it disabled.",
+      "why_it_matters": "Marks the shift of proactive agents from limited previews into mainstream paid products that can act continuously in the background, intensifying competition with OpenAI Dots, Meta Muse and others while raising questions about oversight and autonomy.",
+      "organization": ["Anthropic"],
+      "product": ["Claude Duet", "Claude Opus 5.5"],
+      "category": "Products",
+      "tags": ["agents", "proactive", "workplace", "launch", "availability"],
+      "country": "United States",
+      "country_code": "us",
+      "published_at": "2026-12-10T12:00:00Z",
+      "discovered_at": "2026-12-11T05:10:00Z",
+      "source_name": "Anthropic",
+      "source_url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+      "official_url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+      "verification_status": "confirmed",
+      "confidence": "high",
+      "image_url": "https://assets.claude.com/fc85f6bedfcf8916dc82ae0ec0863577381db6bc.png?rect=0%2C72%2C3840%2C2016&w=2400&h=1260&fit=crop"
+    }
+  ]
+}
