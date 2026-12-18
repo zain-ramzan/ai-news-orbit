@@ -1,0 +1,82 @@
+[
+  {
+    "id": "2026-12-17-anthropic-claude-conjectures-100m",
+    "slug": "anthropic-claude-conjectures-biology-catalog-100m-grants",
+    "headline": "Anthropic launches Claude Conjectures catalog of 270 AI-generated biology leads with up to $100M in grants",
+    "published_at": "2026-12-17T19:00:00Z",
+    "category": "Research",
+    "organization": ["Anthropic"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-17-replit-acquires-cline",
+    "slug": "replit-acquires-open-source-coding-agent-cline",
+    "headline": "Replit acquires open-source coding agent Cline in its largest deal, keeping Apache 2.0 license",
+    "published_at": "2026-12-16T16:00:00Z",
+    "category": "Acquisitions",
+    "organization": ["Replit", "Cline"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-17-cyera-1b-raise-agent-security",
+    "slug": "cyera-raises-1b-at-20b-valuation-for-ai-agent-security",
+    "headline": "Cyera raises $1B at $20B valuation to secure AI agents and data",
+    "published_at": "2026-12-16T12:00:00Z",
+    "category": "Funding",
+    "organization": ["Cyera"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-17-salesforce-agents-36-hour-launch",
+    "slug": "salesforce-ai-agents-prepare-sellers-for-11-products-in-36-hours",
+    "headline": "Salesforce uses AI agents in Slack to ready sellers for 11 new products in 36 hours",
+    "published_at": "2026-12-17T17:00:00Z",
+    "category": "Enterprise",
+    "organization": ["Salesforce"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-17-adobe-cx-enterprise-shopping-agents",
+    "slug": "adobe-launches-tools-for-brands-to-engage-personal-shopping-agents",
+    "headline": "Adobe launches CX Enterprise tools so brands can recognize and sell to personal AI shopping agents",
+    "published_at": "2026-12-16T14:00:00Z",
+    "category": "Products",
+    "organization": ["Adobe"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-17-witnessai-intent-security-model",
+    "slug": "witnessai-launches-intent-based-security-model-for-ai-agents",
+    "headline": "WitnessAI launches Witness Intent, a language model for intent-based AI agent security",
+    "published_at": "2026-12-17T16:00:00Z",
+    "category": "Security",
+    "organization": ["WitnessAI"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-17-openai-apac-agentic-output-65",
+    "slug": "openai-agentic-ai-accounts-for-65-percent-apac-business-output",
+    "headline": "OpenAI: Agentic AI tools accounted for 65% of measured business output in Asia-Pacific",
+    "published_at": "2026-12-16T00:00:00Z",
+    "category": "Enterprise",
+    "organization": ["OpenAI"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-17-redhat-ai-36-agent-controls",
+    "slug": "red-hat-ai-3-6-adds-controls-for-autonomous-agents",
+    "headline": "Red Hat AI 3.6 adds isolated execution and MCP Gateway for autonomous agents",
+    "published_at": "2026-12-17T08:00:00Z",
+    "category": "Infrastructure",
+    "organization": ["Red Hat"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  }
+]
