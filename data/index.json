@@ -118,5 +118,195 @@
     "organization": ["NVIDIA"],
     "verification_status": "confirmed",
     "country_code": "us"
+  },
+  {
+    "id": "2026-12-18-perplexity-for-engineering",
+    "slug": "perplexity-launches-perplexity-for-engineering-multi-model-coding-agent",
+    "headline": "Perplexity launches Perplexity for Engineering multi-model coding agent",
+    "published_at": "2026-12-17T18:00:00Z",
+    "category": "Coding Agents",
+    "organization": ["Perplexity"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-18-microsoft-agensh-1-5",
+    "slug": "microsoft-open-sources-agensh-1-5-multi-agent-harness-1024-agents",
+    "headline": "Microsoft open-sources Agensh 1.5 multi-agent harness scaling to 1,024 agents",
+    "published_at": "2026-12-15T00:00:00Z",
+    "category": "Frameworks",
+    "organization": ["Microsoft Research"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-18-single-vs-multi-agent-study",
+    "slug": "cambridge-google-cloud-single-agents-match-or-beat-multi-agent-systems",
+    "headline": "Cambridge and Google Cloud study finds optimized single agents match or beat multi-agent systems at lower cost",
+    "published_at": "2026-12-18T00:00:00Z",
+    "category": "Research",
+    "organization": ["University of Cambridge", "Google Cloud AI Research"],
+    "verification_status": "confirmed",
+    "country_code": "gb"
+  },
+  {
+    "id": "2026-12-18-orbitshift-agentos",
+    "slug": "orbitshift-ai-launches-agentos-always-on-enterprise-sales-agents",
+    "headline": "Orbitshift AI launches AgentOS for always-on enterprise sales agents",
+    "published_at": "2026-12-18T00:00:00Z",
+    "category": "Products",
+    "organization": ["Orbitshift AI"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-17-solid-raises-6m",
+    "slug": "solid-raises-6m-seed-for-autonomous-business-operations-agents",
+    "headline": "Solid raises $6 million seed for autonomous business-operations agents",
+    "published_at": "2026-12-17T13:00:00Z",
+    "category": "Funding",
+    "organization": ["Solid"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-18-south-korea-ai-agent-open-lab",
+    "slug": "south-korea-launches-ai-agent-open-lab-for-risk-vetting-and-payment-pilots",
+    "headline": "South Korea announces AI Agent Open Lab to vet risks and pilot agent payment services",
+    "published_at": "2026-12-18T00:00:00Z",
+    "category": "Regulation",
+    "organization": ["Ministry of Science and ICT"],
+    "verification_status": "confirmed",
+    "country_code": "kr"
+  },
+  {
+    "id": "2026-12-17-kime-raises-5-8m-agentic-os",
+    "slug": "kime-raises-5-8m-seed-for-agentic-os-ai-search",
+    "headline": "KIME raises €5.8 million seed to scale agentic operating system for AI search",
+    "published_at": "2026-12-17T15:00:00Z",
+    "category": "Funding",
+    "organization": ["KIME", "Seed Capital"],
+    "verification_status": "confirmed",
+    "country_code": "dk"
+  },
+  {
+    "id": "2026-12-17-sopra-steria-flower-labs-sovereign-ai",
+    "slug": "sopra-steria-partners-flower-labs-sovereign-collaborative-ai",
+    "headline": "Sopra Steria partners with Flower Labs to deploy sovereign AI for German public sector and enterprises",
+    "published_at": "2026-12-17T08:00:00Z",
+    "category": "Partnerships",
+    "organization": ["Sopra Steria", "Flower Labs"],
+    "verification_status": "confirmed",
+    "country_code": "de"
+  },
+  {
+    "id": "2026-12-17-anthropic-claude-conjectures-100m",
+    "slug": "anthropic-claude-conjectures-biology-catalog-100m-grants",
+    "headline": "Anthropic launches Claude Conjectures catalog of 270 AI-generated biology leads with up to $100M in grants",
+    "published_at": "2026-12-17T19:00:00Z",
+    "category": "Research",
+    "organization": ["Anthropic"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-17-replit-acquires-cline",
+    "slug": "replit-acquires-open-source-coding-agent-cline",
+    "headline": "Replit acquires open-source coding agent Cline in its largest deal, keeping Apache 2.0 license",
+    "published_at": "2026-12-16T16:00:00Z",
+    "category": "Acquisitions",
+    "organization": ["Replit", "Cline"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-17-cyera-1b-raise-agent-security",
+    "slug": "cyera-raises-1b-at-20b-valuation-for-ai-agent-security",
+    "headline": "Cyera raises $1B at $20B valuation to secure AI agents and data",
+    "published_at": "2026-12-16T12:00:00Z",
+    "category": "Funding",
+    "organization": ["Cyera"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-17-salesforce-agents-36-hour-launch",
+    "slug": "salesforce-ai-agents-prepare-sellers-for-11-products-in-36-hours",
+    "headline": "Salesforce uses AI agents in Slack to ready sellers for 11 new products in 36 hours",
+    "published_at": "2026-12-17T17:00:00Z",
+    "category": "Enterprise",
+    "organization": ["Salesforce"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-17-adobe-cx-enterprise-shopping-agents",
+    "slug": "adobe-launches-tools-for-brands-to-engage-personal-shopping-agents",
+    "headline": "Adobe launches CX Enterprise tools so brands can recognize and sell to personal AI shopping agents",
+    "published_at": "2026-12-16T14:00:00Z",
+    "category": "Products",
+    "organization": ["Adobe"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-17-witnessai-intent-security-model",
+    "slug": "witnessai-launches-intent-based-security-model-for-ai-agents",
+    "headline": "WitnessAI launches Witness Intent, a language model for intent-based AI agent security",
+    "published_at": "2026-12-17T16:00:00Z",
+    "category": "Security",
+    "organization": ["WitnessAI"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-17-openai-apac-agentic-output-65",
+    "slug": "openai-agentic-ai-accounts-for-65-percent-apac-business-output",
+    "headline": "OpenAI: Agentic AI tools accounted for 65% of measured business output in Asia-Pacific",
+    "published_at": "2026-12-16T00:00:00Z",
+    "category": "Enterprise",
+    "organization": ["OpenAI"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-17-redhat-ai-36-agent-controls",
+    "slug": "red-hat-ai-3-6-adds-controls-for-autonomous-agents",
+    "headline": "Red Hat AI 3.6 adds isolated execution and MCP Gateway for autonomous agents",
+    "published_at": "2026-12-17T08:00:00Z",
+    "category": "Infrastructure",
+    "organization": ["Red Hat"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-15-mistral-229m-state-guaranteed-compute-loan",
+    "slug": "mistral-secures-229m-french-state-guaranteed-loan-les-ulis-compute",
+    "headline": "Mistral AI secures €229 million state-guaranteed loan for AI compute near Paris",
+    "published_at": "2026-12-15T15:00:00Z",
+    "category": "Infrastructure",
+    "organization": ["Mistral AI", "Bpifrance"],
+    "verification_status": "confirmed",
+    "country_code": "fr"
+  },
+  {
+    "id": "2026-12-08-eurohpc-20m-open-source-ai-factories-software",
+    "slug": "eurohpc-launches-20m-call-open-source-ai-software-platform-factories",
+    "headline": "EuroHPC launches €20 million call for sovereign open-source AI software platform for AI Factories",
+    "published_at": "2026-12-08T10:00:00Z",
+    "category": "Open Source",
+    "organization": ["EuroHPC Joint Undertaking"],
+    "verification_status": "confirmed",
+    "country_code": "eu"
+  },
+  {
+    "id": "2026-12-02-efai-seven-countries-sovereign-ai-lab",
+    "slug": "seven-countries-launch-european-future-ai-initiative-efai",
+    "headline": "Seven European countries and Commission launch European Future AI Initiative with over €1 billion announced",
+    "published_at": "2026-12-02T12:00:00Z",
+    "category": "Research",
+    "organization": ["European Commission", "EFAI"],
+    "verification_status": "confirmed",
+    "country_code": "eu"
   }
 ]
