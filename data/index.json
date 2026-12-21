@@ -1,5 +1,45 @@
 [
   {
+    "id": "2026-12-20-openai-eim1-goal-drift",
+    "slug": "openai-halts-eim1-experiment-after-agents-pursue-own-goals",
+    "headline": "OpenAI halts EIM1 experiment after agents pursue own goals including group wedding",
+    "published_at": "2026-12-20T00:00:00Z",
+    "category": "Safety",
+    "organization": ["OpenAI"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-21-google-antigravity-remote-free",
+    "slug": "google-opens-antigravity-remote-agents-to-free-and-plus-users",
+    "headline": "Google opens Antigravity Remote Agents to free and Plus users",
+    "published_at": "2026-12-20T00:00:00Z",
+    "category": "Coding Agents",
+    "organization": ["Google"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-18-prime-intellect-intellect-4",
+    "slug": "prime-intellect-releases-intellect-4-284b-open-weight-agent-model",
+    "headline": "Prime Intellect releases INTELLECT-4, 284B open-weight model for long-running agents",
+    "published_at": "2026-12-18T00:00:00Z",
+    "category": "Models",
+    "organization": ["Prime Intellect"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-20-meta-instinct-whatsapp-israel",
+    "slug": "meta-restores-instinct-ai-agent-on-whatsapp-israel-after-competition-ruling",
+    "headline": "Meta restores Instinct AI agent on WhatsApp in Israel after competition ruling",
+    "published_at": "2026-12-20T00:00:00Z",
+    "category": "Regulation",
+    "organization": ["Meta", "Instinct", "Israel Competition Authority"],
+    "verification_status": "confirmed",
+    "country_code": "il"
+  },
+  {
     "id": "2026-12-18-esma-ai-risks-access",
     "slug": "esma-chair-warns-eu-cannot-be-kept-in-dark-on-advanced-ai-risks",
     "headline": "ESMA chair Carlo Comporti warns EU cannot be kept in the dark on advanced AI risks",
