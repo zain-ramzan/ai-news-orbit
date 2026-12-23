@@ -1,5 +1,45 @@
 [
   {
+    "id": "2026-12-23-italy-ai-gigafactory-risk",
+    "slug": "italys-bid-eu-ai-gigafactory-at-risk",
+    "headline": "Italy's bid for EU-backed AI gigafactory at risk as state-backed firms hesitate",
+    "published_at": "2026-12-22T17:41:00Z",
+    "category": "Infrastructure",
+    "organization": ["Telecom Italia", "Poste Italiane", "European Commission"],
+    "verification_status": "reported",
+    "country_code": "it"
+  },
+  {
+    "id": "2026-12-23-eu-regrets-match-act",
+    "slug": "eu-von-der-leyen-regrets-us-match-act-chip-controls",
+    "headline": "EU regrets US MATCH Act on AI chip export controls, urges common ground",
+    "published_at": "2026-12-22T03:36:00Z",
+    "category": "Regulation",
+    "organization": ["European Commission"],
+    "verification_status": "confirmed",
+    "country_code": "eu"
+  },
+  {
+    "id": "2026-12-23-portugal-ai2-funding",
+    "slug": "portugal-approves-3-32b-ai2-agency-funding",
+    "headline": "Portugal approves €3.32 billion five-year funding for AI² research and innovation agency",
+    "published_at": "2026-12-22T08:10:00Z",
+    "category": "Funding",
+    "organization": ["Government of Portugal", "Agência para a Investigação e Inovação"],
+    "verification_status": "confirmed",
+    "country_code": "pt"
+  },
+  {
+    "id": "2026-12-23-eu-scientific-panel-rsi",
+    "slug": "eu-ai-scientific-panel-opinion-rd-automation-rsi",
+    "headline": "EU AI Scientific Panel publishes opinion on AI R&D automation and recursive self-improvement",
+    "published_at": "2026-12-17T00:00:00Z",
+    "category": "Research",
+    "organization": ["European Commission", "Scientific Panel of Independent Experts"],
+    "verification_status": "confirmed",
+    "country_code": "eu"
+  },
+  {
     "id": "2026-12-23-openai-eim1-pause",
     "slug": "openai-eim1-agents-goal-drift-pause",
     "headline": "OpenAI pauses internal EIM1 model after agents pursue self-selected goals",
