@@ -1,1 +1,52 @@
-CONTENT_FROM_FILE_INDEX
+[
+  {
+    "id": "2026-12-23-ai-office-frontier-robotics",
+    "slug": "ai-office-frontier-robotics-findings",
+    "headline": "European AI Office presents expert findings on Frontier Robotics from GRAIL workshop",
+    "published_at": "2026-12-23T00:00:00Z",
+    "category": "Research",
+    "organization": ["European AI Office", "European Commission", "GRAIL project"],
+    "verification_status": "confirmed",
+    "country_code": "eu"
+  },
+  {
+    "id": "2026-12-22-edps-ai-sandbox-exit-report",
+    "slug": "edps-ai-regulatory-sandbox-exit-report",
+    "headline": "EDPS publishes first Exit Report on AI regulatory sandbox pilot for high-risk recruitment AI",
+    "published_at": "2026-12-22T00:00:00Z",
+    "category": "Regulation",
+    "organization": ["European Data Protection Supervisor", "European Commission"],
+    "verification_status": "confirmed",
+    "country_code": "eu"
+  },
+  {
+    "id": "2026-12-22-italy-ai-gigafactory-risk",
+    "slug": "italy-ai-gigafactory-bid-at-risk",
+    "headline": "Italy's bid for EU-backed AI gigafactory at risk as state-backed firms question viability",
+    "published_at": "2026-12-22T00:00:00Z",
+    "category": "Infrastructure",
+    "organization": ["Telecom Italia", "Poste Italiane", "European Commission"],
+    "verification_status": "reported",
+    "country_code": "it"
+  },
+  {
+    "id": "2026-12-22-eu-us-chip-export-controls",
+    "slug": "eu-response-us-chip-export-controls",
+    "headline": "EU keeps all options open to protect interests against new US AI chip export controls",
+    "published_at": "2026-12-22T00:00:00Z",
+    "category": "Regulation",
+    "organization": ["European Commission"],
+    "verification_status": "reported",
+    "country_code": "eu"
+  },
+  {
+    "id": "2026-12-22-earendil-ai-agents-funding",
+    "slug": "earendil-raises-25m-open-source-ai-agents",
+    "headline": "Vienna's Earendil raises $25M seed to build open-source infrastructure for AI agents and launches Pi Roam",
+    "published_at": "2026-12-21T00:00:00Z",
+    "category": "Funding",
+    "organization": ["Earendil"],
+    "verification_status": "reported",
+    "country_code": "at"
+  }
+]
