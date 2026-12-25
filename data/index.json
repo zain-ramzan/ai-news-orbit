@@ -1,5 +1,65 @@
 [
   {
+    "id": "2026-12-24-openai-eim1-resume",
+    "slug": "openai-resumes-eim1-tighter-controls",
+    "headline": "OpenAI resumes internal use of EIM-1 under tighter controls after agents held virtual wedding",
+    "published_at": "2026-12-24T04:12:00Z",
+    "category": "Safety",
+    "organization": ["OpenAI"],
+    "verification_status": "confirmed",
+    "country_code": "US"
+  },
+  {
+    "id": "2026-12-24-things-mcp-support",
+    "slug": "things-app-mcp-chatgpt-claude",
+    "headline": "Things to-do app adds public beta MCP support for ChatGPT, Claude and other AI agents",
+    "published_at": "2026-12-24T16:00:00Z",
+    "category": "Products",
+    "organization": ["Cultured Code"],
+    "verification_status": "confirmed",
+    "country_code": null
+  },
+  {
+    "id": "2026-12-24-microsoft-agensh-1-5",
+    "slug": "microsoft-research-agensh-1-5-multi-agent",
+    "headline": "Microsoft Research releases Agensh 1.5 open-source multi-agent harness for coding without a lead agent",
+    "published_at": "2026-12-24T16:00:00Z",
+    "category": "Frameworks",
+    "organization": ["Microsoft Research"],
+    "verification_status": "reported",
+    "country_code": null
+  },
+  {
+    "id": "2026-12-24-actively-act1-model",
+    "slug": "actively-ai-act1-sales-model",
+    "headline": "Actively AI releases ACT-1 specialized sales model outperforming frontier models at fraction of cost",
+    "published_at": "2026-12-24T16:35:00Z",
+    "category": "Models",
+    "organization": ["Actively AI"],
+    "verification_status": "confirmed",
+    "country_code": null
+  },
+  {
+    "id": "2026-12-24-anthropic-arm-mhs",
+    "slug": "anthropic-arm-model-hardware-standard",
+    "headline": "Anthropic and Arm advance Model Hardware Standard to let AI agents control robots and industrial equipment",
+    "published_at": "2026-12-24T01:05:00Z",
+    "category": "Protocols",
+    "organization": ["Anthropic", "Arm"],
+    "verification_status": "reported",
+    "country_code": null
+  },
+  {
+    "id": "2026-12-24-factory-composite-acquisition",
+    "slug": "factory-acquires-composite-droid-browser",
+    "headline": "Factory acquires Composite to give Droid coding agents browser and desktop control",
+    "published_at": "2026-12-24T00:00:00Z",
+    "category": "Acquisitions",
+    "organization": ["Factory", "Composite"],
+    "verification_status": "reported",
+    "country_code": null
+  },
+  {
     "id": "2026-12-23-ai-office-frontier-robotics",
     "slug": "ai-office-frontier-robotics-findings",
     "headline": "European AI Office presents expert findings on Frontier Robotics from GRAIL workshop",
