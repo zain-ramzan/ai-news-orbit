@@ -1,5 +1,15 @@
 [
   {
+    "id": "2026-12-25-nvidia-nano-code2video",
+    "slug": "nvidia-open-sources-nano-code2video-3d-agent",
+    "headline": "Nvidia open-sources nano-code2video agent harness for generating editable 3D scenes from code",
+    "published_at": "2026-12-25T19:45:00Z",
+    "category": "Open Source",
+    "organization": ["Nvidia", "NVlabs"],
+    "verification_status": "confirmed",
+    "country_code": "US"
+  },
+  {
     "id": "2026-12-25-baidu-xiaoda-dazi",
     "slug": "baidu-launches-xiaoda-proactive-agent-dazi-7000-firms",
     "headline": "Baidu unveils proactive Xiaoda AI assistant as Dazi enterprise platform reaches 7,000 companies",
@@ -10,14 +20,44 @@
     "country_code": "CN"
   },
   {
-    "id": "2026-12-25-nvidia-nano-code2video",
-    "slug": "nvidia-open-sources-nano-code2video-3d-agent",
-    "headline": "Nvidia open-sources nano-code2video agent harness for generating editable 3D scenes from code",
-    "published_at": "2026-12-25T19:45:00Z",
-    "category": "Open Source",
-    "organization": ["Nvidia", "NVlabs"],
+    "id": "2026-12-23-belgium-ai-sandboxes",
+    "slug": "belgium-approves-ai-regulatory-sandboxes-draft",
+    "headline": "Belgium approves draft law for AI regulatory sandboxes to support company testing",
+    "published_at": "2026-12-23T09:34:00Z",
+    "category": "Regulation",
+    "organization": ["Belgian Government", "Vanessa Matz"],
     "verification_status": "confirmed",
-    "country_code": "US"
+    "country_code": "be"
+  },
+  {
+    "id": "2026-12-22-mistral-portugal-infrastructure",
+    "slug": "mistral-eyes-portugal-ai-infrastructure-gigafactory",
+    "headline": "Mistral AI expresses interest in Portugal AI infrastructure and gigafactory participation",
+    "published_at": "2026-12-22T16:00:00Z",
+    "category": "Infrastructure",
+    "organization": ["Mistral AI", "Portuguese Government"],
+    "verification_status": "reported",
+    "country_code": "pt"
+  },
+  {
+    "id": "2026-12-22-petrichor-funding",
+    "slug": "petrichor-raises-2-6m-ai-sales-agents",
+    "headline": "Belgrade's Petrichor raises \u20ac2.6M pre-seed for AI sales agents",
+    "published_at": "2026-12-22T17:14:00Z",
+    "category": "Funding",
+    "organization": ["Petrichor"],
+    "verification_status": "reported",
+    "country_code": "rs"
+  },
+  {
+    "id": "2026-12-02-eu-ai-act-nudification-ban",
+    "slug": "eu-ai-act-nudification-ban-applies",
+    "headline": "EU AI Act ban on nudification apps starts applying with Commission platform scrutiny",
+    "published_at": "2026-12-02T11:00:00Z",
+    "category": "Regulation",
+    "organization": ["European Commission", "European AI Office"],
+    "verification_status": "confirmed",
+    "country_code": "eu"
   },
   {
     "id": "2026-12-24-openai-eim1-resume",
