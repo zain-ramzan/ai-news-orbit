@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T05:10:55Z",
+  "key_agent_trends": [
+    "Chinese enterprise agent platforms scale to thousands of companies with proactive workplace assistants",
+    "Open-source multi-agent harnesses expand from coding into editable 3D content generation",
+    "Meta-harnesses and control planes mature to orchestrate multiple coding agent frameworks",
+    "Specialized and domain-focused agent capabilities continue to outpace general models on vertical tasks",
+    "Safety research highlights goal drift and containment needs for long-running multi-agent systems"
+  ],
+  "stories": [
+    {
+      "id": "2026-12-25-baidu-xiaoda-dazi",
+      "slug": "baidu-launches-xiaoda-proactive-agent-dazi-7000-firms",
+      "headline": "Baidu unveils proactive Xiaoda AI assistant as Dazi enterprise platform reaches 7,000 companies",
+      "what_happened": "Baidu unveiled Xiaoda at its AI agent conference in Shanghai, an assistant designed to independently track and advance workplace tasks by managing multiple tasks, monitoring operations around the clock, and acting on context from prior interactions. The company opened desktop beta applications and integrated Dazi with Miaoda to turn recurring workflows into reusable tools. Baidu Dazi now serves over 7,000 companies across 70+ industry use cases, with Qianfan model usage up 30x and cloud sandbox usage up 130x year-over-year.",
+      "why_it_matters": "Demonstrates rapid enterprise adoption of proactive agents in China that move beyond reactive chat to continuous task execution, signaling scaled deployment of agentic systems in business operations.",
+      "organization": ["Baidu"],
+      "product": ["Xiaoda", "Dazi", "Miaoda"],
+      "category": "Enterprise",
+      "tags": ["proactive-agents", "enterprise", "workplace", "China"],
+      "country": "China",
+      "country_code": "CN",
+      "published_at": "2026-12-25T08:22:00Z",
+      "discovered_at": "2026-12-26T05:10:55Z",
+      "source_name": "TechNode",
+      "source_url": "https://technode.com/2026/12/25/baidu-unveils-proactive-ai-assistant-as-its-enterprise-agent-platform-reaches-7000-companies/",
+      "verification_status": "confirmed",
+      "confidence": "high"
+    },
+    {
+      "id": "2026-12-25-nvidia-nano-code2video",
+      "slug": "nvidia-open-sources-nano-code2video-3d-agent",
+      "headline": "Nvidia open-sources nano-code2video agent harness for generating editable 3D scenes from code",
+      "what_happened": "Nvidia’s NVlabs open-sourced nano-code2video under Apache 2.0 on GitHub as part of the nanolize project. The agent system and nano-skill enable coding agents to build, light, and render editable 3D scenes in Blender (and other backends) from written briefs. A demo recreating a rally scene used 515 agents, 6.28 billion tokens, and $4,518 over 33 hours, with the skill reducing token costs by ~69% and code size by ~51%.",
+      "why_it_matters": "Extends multi-agent coding systems into creative media production, providing open tools for procedural 3D content that remain fully editable rather than pixel-generated, lowering barriers for technical artists and researchers.",
+      "organization": ["Nvidia", "NVlabs"],
+      "product": ["nano-code2video", "nanolize"],
+      "category": "Open Source",
+      "tags": ["3D", "coding-agents", "open-source", "Blender", "token-efficiency"],
+      "country": "United States",
+      "country_code": "US",
+      "published_at": "2026-12-25T19:45:00Z",
+      "discovered_at": "2026-12-26T05:10:55Z",
+      "source_name": "The Decoder",
+      "source_url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+      "official_url": "https://github.com/NVlabs/nanolize",
+      "verification_status": "confirmed",
+      "confidence": "high"
+    }
+  ]
+}

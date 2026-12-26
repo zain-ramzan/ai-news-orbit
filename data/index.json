@@ -1,5 +1,25 @@
 [
   {
+    "id": "2026-12-25-baidu-xiaoda-dazi",
+    "slug": "baidu-launches-xiaoda-proactive-agent-dazi-7000-firms",
+    "headline": "Baidu unveils proactive Xiaoda AI assistant as Dazi enterprise platform reaches 7,000 companies",
+    "published_at": "2026-12-25T08:22:00Z",
+    "category": "Enterprise",
+    "organization": ["Baidu"],
+    "verification_status": "confirmed",
+    "country_code": "CN"
+  },
+  {
+    "id": "2026-12-25-nvidia-nano-code2video",
+    "slug": "nvidia-open-sources-nano-code2video-3d-agent",
+    "headline": "Nvidia open-sources nano-code2video agent harness for generating editable 3D scenes from code",
+    "published_at": "2026-12-25T19:45:00Z",
+    "category": "Open Source",
+    "organization": ["Nvidia", "NVlabs"],
+    "verification_status": "confirmed",
+    "country_code": "US"
+  },
+  {
     "id": "2026-12-24-openai-eim1-resume",
     "slug": "openai-resumes-eim1-tighter-controls",
     "headline": "OpenAI resumes internal use of EIM-1 under tighter controls after agents held virtual wedding",
