@@ -1,112 +1,42 @@
 [
   {
-    "id": "2026-12-27-singapore-artex-breaches",
-    "slug": "singapore-police-csa-link-data-breaches-artex-agentic-frameworks",
-    "headline": "Singapore Police and CSA link recent data breaches to ARTEX and agentic offensive frameworks",
-    "published_at": "2026-12-27T03:00:00Z",
-    "category": "Security",
-    "organization": ["Singapore Police Force", "Cyber Security Agency of Singapore"],
+    "id": "2026-12-24-netherlands-meta-glasses-ban",
+    "slug": "amsterdam-court-bans-meta-smart-glasses-sales-ai-training",
+    "headline": "Amsterdam court orders Meta to halt smart glasses sales in the Netherlands and bars AI training on Dutch recordings",
+    "published_at": "2026-12-24T12:00:00Z",
+    "category": "Regulation",
+    "organization": ["Amsterdam District Court", "Meta"],
     "verification_status": "confirmed",
-    "country_code": "SG"
+    "country_code": "nl"
   },
   {
-    "id": "2026-12-26-openmoss-eta-rl-27b",
-    "slug": "openmoss-releases-eta-rl-27b-open-robot-agent-rl-no-demos",
-    "headline": "OpenMOSS open-sources ETA-RL-27B robot agent trained via RL without human demonstrations",
-    "published_at": "2026-12-26T05:41:00Z",
-    "category": "Open Source",
-    "organization": ["OpenMOSS"],
+    "id": "2026-12-22-portugal-ai2-budget",
+    "slug": "portugal-approves-3-32-billion-five-year-budget-ai2-agency",
+    "headline": "Portugal approves €3.32 billion five-year science and innovation budget for merged AI² agency",
+    "published_at": "2026-12-22T09:00:00Z",
+    "category": "Funding",
+    "organization": ["Portuguese Government", "Agência para a Investigação e Inovação (AI²)"],
     "verification_status": "confirmed",
-    "country_code": "CN"
+    "country_code": "pt"
   },
   {
-    "id": "2026-12-27-agentmsgr-workspace",
-    "slug": "agentmsgr-launches-ai-agent-team-workspace",
-    "headline": "AgentMsgr launches Workspace for team collaboration across ChatGPT, Claude and other agents",
-    "published_at": "2026-12-27T19:55:00Z",
-    "category": "Products",
-    "organization": ["AgentMsgr"],
-    "verification_status": "confirmed",
-    "country_code": "US"
-  },
-  {
-    "id": "2026-12-27-anthropic-claude-outage-files",
-    "slug": "anthropic-warns-claude-code-cowork-files-may-be-damaged",
-    "headline": "Anthropic warns some Claude Code and Cowork cloud session files may be missing or damaged after outage",
-    "published_at": "2026-12-27T11:21:00Z",
-    "category": "Infrastructure",
-    "organization": ["Anthropic"],
-    "verification_status": "confirmed",
-    "country_code": "US"
-  },
-  {
-    "id": "2026-12-26-ant-ling-3-3-flash",
-    "slug": "ant-group-open-sources-ling-3-3-flash-agentic-gains",
-    "headline": "Ant Group open-sources Ling-3.3-flash with major agentic gains and 2.75x long-context throughput",
-    "published_at": "2026-12-26T08:00:00Z",
-    "category": "Open Source",
-    "organization": ["Ant Group", "inclusionAI"],
-    "verification_status": "confirmed",
-    "country_code": "CN"
-  },
-  {
-    "id": "2026-12-26-amazon-meta-openai-talks",
-    "slug": "amazon-talks-open-store-meta-openai-agents",
-    "headline": "Amazon in talks to open store to Meta and OpenAI agents after Instinct deal, FT reports",
-    "published_at": "2026-12-25T12:00:00Z",
-    "category": "Partnerships",
-    "organization": ["Amazon", "Meta", "OpenAI"],
-    "verification_status": "reported",
-    "country_code": "US"
-  },
-  {
-    "id": "2026-12-25-claude-opus-protein-data",
-    "slug": "stanford-researcher-claude-opus-removed-protein-sequences",
-    "headline": "Stanford researcher claims Claude Opus removed protein sequences from training data without notice",
-    "published_at": "2026-12-25T00:00:00Z",
+    "id": "2026-12-17-eu-scientific-panel-rsi",
+    "slug": "eu-ai-scientific-panel-opinion-rd-automation-recursive-self-improvement",
+    "headline": "EU AI Scientific Panel publishes opinion on AI R&D automation and recursive self-improvement risks",
+    "published_at": "2026-12-17T00:00:00Z",
     "category": "Safety",
-    "organization": ["Anthropic", "Stanford"],
-    "verification_status": "reported",
-    "country_code": "US"
-  },
-  {
-    "id": "2026-12-26-orlando-health-artex-contained",
-    "slug": "orlando-health-artex-cyberattack-contained",
-    "headline": "Orlando Health says ARTEX-linked cyberattack is contained",
-    "published_at": "2026-12-26T00:00:00Z",
-    "category": "Security",
-    "organization": ["Orlando Health"],
-    "verification_status": "reported",
-    "country_code": "US"
-  },
-  {
-    "id": "2026-12-26-deepmind-multiverse-benchmark",
-    "slug": "deepmind-multiverse-agents-fail-third-everyday-tasks",
-    "headline": "DeepMind MultiVerse benchmark: best agents succeed on only 70% of everyday multi-service tasks",
-    "published_at": "2026-11-27T00:00:00Z",
-    "category": "Benchmarks",
-    "organization": ["Google DeepMind", "MLCommons"],
+    "organization": ["European Commission", "EU AI Scientific Panel"],
     "verification_status": "confirmed",
-    "country_code": "US"
+    "country_code": "eu"
   },
   {
-    "id": "2026-12-25-nvidia-nano-code2video",
-    "slug": "nvidia-open-sources-nano-code2video-3d-agent",
-    "headline": "Nvidia open-sources nano-code2video agent harness for generating editable 3D scenes from code",
-    "published_at": "2026-12-25T19:45:00Z",
-    "category": "Open Source",
-    "organization": ["Nvidia", "NVlabs"],
+    "id": "2026-12-09-netherlands-ai-sandbox",
+    "slug": "netherlands-opens-dutch-ai-regulatory-sandbox-dars",
+    "headline": "Netherlands opens Dutch AI Regulatory Sandbox for developers under the AI Act",
+    "published_at": "2026-12-09T12:38:00Z",
+    "category": "Regulation",
+    "organization": ["Autoriteit Persoonsgegevens", "Rijksinspectie Digitale Infrastructuur"],
     "verification_status": "confirmed",
-    "country_code": "US"
-  },
-  {
-    "id": "2026-12-25-baidu-xiaoda-dazi",
-    "slug": "baidu-launches-xiaoda-proactive-agent-dazi-7000-firms",
-    "headline": "Baidu unveils proactive Xiaoda AI assistant as Dazi enterprise platform reaches 7,000 companies",
-    "published_at": "2026-12-25T08:22:00Z",
-    "category": "Enterprise",
-    "organization": ["Baidu"],
-    "verification_status": "confirmed",
-    "country_code": "CN"
+    "country_code": "nl"
   }
 ]
