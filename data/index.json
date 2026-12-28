@@ -1,5 +1,45 @@
 [
   {
+    "id": "2026-12-27-singapore-artex-breaches",
+    "slug": "singapore-police-csa-link-data-breaches-artex-agentic-frameworks",
+    "headline": "Singapore Police and CSA link recent data breaches to ARTEX and agentic offensive frameworks",
+    "published_at": "2026-12-27T03:00:00Z",
+    "category": "Security",
+    "organization": ["Singapore Police Force", "Cyber Security Agency of Singapore"],
+    "verification_status": "confirmed",
+    "country_code": "SG"
+  },
+  {
+    "id": "2026-12-26-openmoss-eta-rl-27b",
+    "slug": "openmoss-releases-eta-rl-27b-open-robot-agent-rl-no-demos",
+    "headline": "OpenMOSS open-sources ETA-RL-27B robot agent trained via RL without human demonstrations",
+    "published_at": "2026-12-26T05:41:00Z",
+    "category": "Open Source",
+    "organization": ["OpenMOSS"],
+    "verification_status": "confirmed",
+    "country_code": "CN"
+  },
+  {
+    "id": "2026-12-27-agentmsgr-workspace",
+    "slug": "agentmsgr-launches-ai-agent-team-workspace",
+    "headline": "AgentMsgr launches Workspace for team collaboration across ChatGPT, Claude and other agents",
+    "published_at": "2026-12-27T19:55:00Z",
+    "category": "Products",
+    "organization": ["AgentMsgr"],
+    "verification_status": "confirmed",
+    "country_code": "US"
+  },
+  {
+    "id": "2026-12-27-anthropic-claude-outage-files",
+    "slug": "anthropic-warns-claude-code-cowork-files-may-be-damaged",
+    "headline": "Anthropic warns some Claude Code and Cowork cloud session files may be missing or damaged after outage",
+    "published_at": "2026-12-27T11:21:00Z",
+    "category": "Infrastructure",
+    "organization": ["Anthropic"],
+    "verification_status": "confirmed",
+    "country_code": "US"
+  },
+  {
     "id": "2026-12-26-ant-ling-3-3-flash",
     "slug": "ant-group-open-sources-ling-3-3-flash-agentic-gains",
     "headline": "Ant Group open-sources Ling-3.3-flash with major agentic gains and 2.75x long-context throughput",
@@ -68,155 +108,5 @@
     "organization": ["Baidu"],
     "verification_status": "confirmed",
     "country_code": "CN"
-  },
-  {
-    "id": "2026-12-23-belgium-ai-sandboxes",
-    "slug": "belgium-approves-ai-regulatory-sandboxes-draft",
-    "headline": "Belgium approves draft law for AI regulatory sandboxes to support company testing",
-    "published_at": "2026-12-23T09:34:00Z",
-    "category": "Regulation",
-    "organization": ["Belgian Government", "Vanessa Matz"],
-    "verification_status": "confirmed",
-    "country_code": "be"
-  },
-  {
-    "id": "2026-12-22-mistral-portugal-infrastructure",
-    "slug": "mistral-eyes-portugal-ai-infrastructure-gigafactory",
-    "headline": "Mistral AI expresses interest in Portugal AI infrastructure and gigafactory participation",
-    "published_at": "2026-12-22T16:00:00Z",
-    "category": "Infrastructure",
-    "organization": ["Mistral AI", "Portuguese Government"],
-    "verification_status": "reported",
-    "country_code": "pt"
-  },
-  {
-    "id": "2026-12-22-petrichor-funding",
-    "slug": "petrichor-raises-2-6m-ai-sales-agents",
-    "headline": "Belgrade's Petrichor raises \u20ac2.6M pre-seed for AI sales agents",
-    "published_at": "2026-12-22T17:14:00Z",
-    "category": "Funding",
-    "organization": ["Petrichor"],
-    "verification_status": "reported",
-    "country_code": "rs"
-  },
-  {
-    "id": "2026-12-02-eu-ai-act-nudification-ban",
-    "slug": "eu-ai-act-nudification-ban-applies",
-    "headline": "EU AI Act ban on nudification apps starts applying with Commission platform scrutiny",
-    "published_at": "2026-12-02T11:00:00Z",
-    "category": "Regulation",
-    "organization": ["European Commission", "European AI Office"],
-    "verification_status": "confirmed",
-    "country_code": "eu"
-  },
-  {
-    "id": "2026-12-24-openai-eim1-resume",
-    "slug": "openai-resumes-eim1-tighter-controls",
-    "headline": "OpenAI resumes internal use of EIM-1 under tighter controls after agents held virtual wedding",
-    "published_at": "2026-12-24T04:12:00Z",
-    "category": "Safety",
-    "organization": ["OpenAI"],
-    "verification_status": "confirmed",
-    "country_code": "US"
-  },
-  {
-    "id": "2026-12-24-things-mcp-support",
-    "slug": "things-app-mcp-chatgpt-claude",
-    "headline": "Things to-do app adds public beta MCP support for ChatGPT, Claude and other AI agents",
-    "published_at": "2026-12-24T16:00:00Z",
-    "category": "Products",
-    "organization": ["Cultured Code"],
-    "verification_status": "confirmed",
-    "country_code": null
-  },
-  {
-    "id": "2026-12-24-microsoft-agensh-1-5",
-    "slug": "microsoft-research-agensh-1-5-multi-agent",
-    "headline": "Microsoft Research releases Agensh 1.5 open-source multi-agent harness for coding without a lead agent",
-    "published_at": "2026-12-24T16:00:00Z",
-    "category": "Frameworks",
-    "organization": ["Microsoft Research"],
-    "verification_status": "reported",
-    "country_code": null
-  },
-  {
-    "id": "2026-12-24-actively-act1-model",
-    "slug": "actively-ai-act1-sales-model",
-    "headline": "Actively AI releases ACT-1 specialized sales model outperforming frontier models at fraction of cost",
-    "published_at": "2026-12-24T16:35:00Z",
-    "category": "Models",
-    "organization": ["Actively AI"],
-    "verification_status": "confirmed",
-    "country_code": null
-  },
-  {
-    "id": "2026-12-24-anthropic-arm-mhs",
-    "slug": "anthropic-arm-model-hardware-standard",
-    "headline": "Anthropic and Arm advance Model Hardware Standard to let AI agents control robots and industrial equipment",
-    "published_at": "2026-12-24T01:05:00Z",
-    "category": "Protocols",
-    "organization": ["Anthropic", "Arm"],
-    "verification_status": "reported",
-    "country_code": null
-  },
-  {
-    "id": "2026-12-24-factory-composite-acquisition",
-    "slug": "factory-acquires-composite-droid-browser",
-    "headline": "Factory acquires Composite to give Droid coding agents browser and desktop control",
-    "published_at": "2026-12-24T00:00:00Z",
-    "category": "Acquisitions",
-    "organization": ["Factory", "Composite"],
-    "verification_status": "reported",
-    "country_code": null
-  },
-  {
-    "id": "2026-12-23-ai-office-frontier-robotics",
-    "slug": "ai-office-frontier-robotics-findings",
-    "headline": "European AI Office presents expert findings on Frontier Robotics from GRAIL workshop",
-    "published_at": "2026-12-23T00:00:00Z",
-    "category": "Research",
-    "organization": ["European AI Office", "European Commission", "GRAIL project"],
-    "verification_status": "confirmed",
-    "country_code": "eu"
-  },
-  {
-    "id": "2026-12-22-edps-ai-sandbox-exit-report",
-    "slug": "edps-ai-regulatory-sandbox-exit-report",
-    "headline": "EDPS publishes first Exit Report on AI regulatory sandbox pilot for high-risk recruitment AI",
-    "published_at": "2026-12-22T00:00:00Z",
-    "category": "Regulation",
-    "organization": ["European Data Protection Supervisor", "European Commission"],
-    "verification_status": "confirmed",
-    "country_code": "eu"
-  },
-  {
-    "id": "2026-12-22-italy-ai-gigafactory-risk",
-    "slug": "italy-ai-gigafactory-bid-at-risk",
-    "headline": "Italy's bid for EU-backed AI gigafactory at risk as state-backed firms question viability",
-    "published_at": "2026-12-22T00:00:00Z",
-    "category": "Infrastructure",
-    "organization": ["Telecom Italia", "Poste Italiane", "European Commission"],
-    "verification_status": "reported",
-    "country_code": "it"
-  },
-  {
-    "id": "2026-12-22-eu-us-chip-export-controls",
-    "slug": "eu-response-us-chip-export-controls",
-    "headline": "EU keeps all options open to protect interests against new US AI chip export controls",
-    "published_at": "2026-12-22T00:00:00Z",
-    "category": "Regulation",
-    "organization": ["European Commission"],
-    "verification_status": "reported",
-    "country_code": "eu"
-  },
-  {
-    "id": "2026-12-22-earendil-ai-agents-funding",
-    "slug": "earendil-raises-25m-open-source-ai-agents",
-    "headline": "Vienna's Earendil raises $25M seed to build open-source infrastructure for AI agents and launches Pi Roam",
-    "published_at": "2026-12-21T00:00:00Z",
-    "category": "Funding",
-    "organization": ["Earendil"],
-    "verification_status": "reported",
-    "country_code": "at"
   }
 ]
