@@ -1,1 +1,122 @@
-PLACEHOLDER_INDEX
+[
+  {
+    "id": "2026-12-28-microsoft-low-cost-agent-attacks",
+    "slug": "microsoft-analysis-ai-agent-attacks-hit-financial-firms-for-30-dollars",
+    "headline": "Microsoft analysis: AI agent attacks hit 25 financial firms in five days for about $30",
+    "published_at": "2026-12-28T21:00:00Z",
+    "category": "Security",
+    "organization": ["Microsoft"],
+    "verification_status": "reported",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-28-aws-bedrock-managed-agents-openai",
+    "slug": "aws-previews-bedrock-managed-agents-for-openai-codex-harness",
+    "headline": "AWS previews Bedrock Managed Agents running OpenAI\u2019s Codex harness",
+    "published_at": "2026-12-28T18:34:00Z",
+    "category": "Products",
+    "organization": ["Amazon Web Services", "OpenAI"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-28-italy-tim-gigafactory-bid",
+    "slug": "italy-tim-drops-board-review-eu-ai-gigafactory-bid",
+    "headline": "TIM drops board review of Italy's bid for EU-backed AI gigafactory",
+    "published_at": "2026-12-28T17:13:00Z",
+    "category": "Infrastructure",
+    "organization": ["Telecom Italia", "Poste Italiane", "European Commission"],
+    "verification_status": "reported",
+    "country_code": "it"
+  },
+  {
+    "id": "2026-12-28-chinese-platforms-scale-back-standalone-agents",
+    "slug": "chinese-tech-giants-scale-back-standalone-ai-agent-platforms",
+    "headline": "Chinese tech giants scale back or sunset standalone AI agent platforms",
+    "published_at": "2026-12-28T12:42:00Z",
+    "category": "Products",
+    "organization": ["Baidu", "Tencent", "Alibaba", "ByteDance"],
+    "verification_status": "reported",
+    "country_code": "cn"
+  },
+  {
+    "id": "2026-12-28-indramind-graphext-acquisition",
+    "slug": "indramind-acquires-graphext-assets-agentic-ai",
+    "headline": "IndraMind acquires Graphext software assets to expand agentic AI capabilities",
+    "published_at": "2026-12-28T12:00:00Z",
+    "category": "Acquisitions",
+    "organization": ["Indra Group", "IndraMind", "Graphext"],
+    "verification_status": "confirmed",
+    "country_code": "es"
+  },
+  {
+    "id": "2026-12-28-digirag-luxembourg-agents",
+    "slug": "luxembourg-startup-launches-digirag-ai-agent-platform",
+    "headline": "Luxembourg startup launches DigiRAG platform for building controlled AI agents",
+    "published_at": "2026-12-28T11:20:00Z",
+    "category": "Products",
+    "organization": ["Digital Transformation Luxembourg"],
+    "verification_status": "reported",
+    "country_code": "lu"
+  },
+  {
+    "id": "2026-12-28-south-korea-pipc-agentic-ai-privacy",
+    "slug": "south-korea-pipc-guidelines-hold-operators-responsible-for-ai-agent-data",
+    "headline": "South Korea\u2019s privacy regulator holds companies responsible for personal data handled by AI agents",
+    "published_at": "2026-12-28T07:00:00Z",
+    "category": "Regulation",
+    "organization": ["Personal Information Protection Commission"],
+    "verification_status": "confirmed",
+    "country_code": "kr"
+  },
+  {
+    "id": "2026-12-28-fortinet-fortiagent",
+    "slug": "fortinet-launches-fortiagent-approved-action-network-security-agent",
+    "headline": "Fortinet launches FortiAgent, an approved-action agent for network and security operations",
+    "published_at": "2026-12-17T00:00:00Z",
+    "category": "Products",
+    "organization": ["Fortinet"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-24-netherlands-meta-glasses-ban",
+    "slug": "amsterdam-court-bans-meta-smart-glasses-sales-ai-training",
+    "headline": "Amsterdam court orders Meta to halt smart glasses sales in the Netherlands and bars AI training on Dutch recordings",
+    "published_at": "2026-12-24T12:00:00Z",
+    "category": "Regulation",
+    "organization": ["Amsterdam District Court", "Meta"],
+    "verification_status": "confirmed",
+    "country_code": "nl"
+  },
+  {
+    "id": "2026-12-22-portugal-ai2-budget",
+    "slug": "portugal-approves-3-32-billion-five-year-budget-ai2-agency",
+    "headline": "Portugal approves \u20ac3.32 billion five-year science and innovation budget for merged AI\u00b2 agency",
+    "published_at": "2026-12-22T09:00:00Z",
+    "category": "Funding",
+    "organization": ["Portuguese Government", "Ag\u00eancia para a Investiga\u00e7\u00e3o e Inova\u00e7\u00e3o (AI\u00b2)"],
+    "verification_status": "confirmed",
+    "country_code": "pt"
+  },
+  {
+    "id": "2026-12-17-eu-scientific-panel-rsi",
+    "slug": "eu-ai-scientific-panel-opinion-rd-automation-recursive-self-improvement",
+    "headline": "EU AI Scientific Panel publishes opinion on AI R&D automation and recursive self-improvement risks",
+    "published_at": "2026-12-17T00:00:00Z",
+    "category": "Safety",
+    "organization": ["European Commission", "EU AI Scientific Panel"],
+    "verification_status": "confirmed",
+    "country_code": "eu"
+  },
+  {
+    "id": "2026-12-09-netherlands-ai-sandbox",
+    "slug": "netherlands-opens-dutch-ai-regulatory-sandbox-dars",
+    "headline": "Netherlands opens Dutch AI Regulatory Sandbox for developers under the AI Act",
+    "published_at": "2026-12-09T12:38:00Z",
+    "category": "Regulation",
+    "organization": ["Autoriteit Persoonsgegevens", "Rijksinspectie Digitale Infrastructuur"],
+    "verification_status": "confirmed",
+    "country_code": "nl"
+  }
+]
