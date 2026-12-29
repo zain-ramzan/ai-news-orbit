@@ -1,5 +1,55 @@
 [
   {
+    "id": "2026-12-28-aws-bedrock-managed-agents-openai",
+    "slug": "aws-previews-bedrock-managed-agents-for-openai-codex-harness",
+    "headline": "AWS previews Bedrock Managed Agents running OpenAI’s Codex harness",
+    "published_at": "2026-12-28T18:34:00Z",
+    "category": "Products",
+    "organization": ["Amazon Web Services", "OpenAI"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-28-south-korea-pipc-agentic-ai-privacy",
+    "slug": "south-korea-pipc-guidelines-hold-operators-responsible-for-ai-agent-data",
+    "headline": "South Korea’s privacy regulator holds companies responsible for personal data handled by AI agents",
+    "published_at": "2026-12-28T07:00:00Z",
+    "category": "Regulation",
+    "organization": ["Personal Information Protection Commission"],
+    "verification_status": "confirmed",
+    "country_code": "kr"
+  },
+  {
+    "id": "2026-12-28-fortinet-fortiagent",
+    "slug": "fortinet-launches-fortiagent-approved-action-network-security-agent",
+    "headline": "Fortinet launches FortiAgent, an approved-action agent for network and security operations",
+    "published_at": "2026-12-17T00:00:00Z",
+    "category": "Products",
+    "organization": ["Fortinet"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-28-chinese-platforms-scale-back-standalone-agents",
+    "slug": "chinese-tech-giants-scale-back-standalone-ai-agent-platforms",
+    "headline": "Chinese tech giants scale back or sunset standalone AI agent platforms",
+    "published_at": "2026-12-28T12:42:00Z",
+    "category": "Products",
+    "organization": ["Baidu", "Tencent", "Alibaba", "ByteDance"],
+    "verification_status": "reported",
+    "country_code": "cn"
+  },
+  {
+    "id": "2026-12-28-microsoft-low-cost-agent-attacks",
+    "slug": "microsoft-analysis-ai-agent-attacks-hit-financial-firms-for-30-dollars",
+    "headline": "Microsoft analysis: AI agent attacks hit 25 financial firms in five days for about $30",
+    "published_at": "2026-12-28T21:00:00Z",
+    "category": "Security",
+    "organization": ["Microsoft"],
+    "verification_status": "reported",
+    "country_code": "us"
+  },
+  {
     "id": "2026-12-24-netherlands-meta-glasses-ban",
     "slug": "amsterdam-court-bans-meta-smart-glasses-sales-ai-training",
     "headline": "Amsterdam court orders Meta to halt smart glasses sales in the Netherlands and bars AI training on Dutch recordings",
