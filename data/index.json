@@ -1,5 +1,55 @@
 [
   {
+    "id": "2026-12-29-european-firms-switch-mistral",
+    "slug": "european-firms-switch-to-mistral-over-us-ai-access-fears",
+    "headline": "European firms move AI workloads to Mistral citing sovereignty and US access risks",
+    "published_at": "2026-12-29T10:30:00Z",
+    "category": "Enterprise",
+    "organization": ["Mistral AI", "Factor10", "DigiQuip", "Klarx"],
+    "verification_status": "reported",
+    "country_code": "eu"
+  },
+  {
+    "id": "2026-12-27-mistral-vibe-sandbox-incident",
+    "slug": "mistral-confirms-security-incident-in-vibe-sandboxes",
+    "headline": "Mistral confirms security incident affecting limited Vibe coding and productivity sandboxes",
+    "published_at": "2026-12-27T18:58:00Z",
+    "category": "Security",
+    "organization": ["Mistral AI"],
+    "verification_status": "confirmed",
+    "country_code": "fr"
+  },
+  {
+    "id": "2026-12-23-drimble-1m-funding-mcp",
+    "slug": "drimble-raises-1m-company-data-mcp-ai-agents",
+    "headline": "Dutch Drimble raises \u20ac1M to feed company data into ChatGPT, Claude and AI agents via MCP",
+    "published_at": "2026-12-23T21:24:00Z",
+    "category": "Funding",
+    "organization": ["Drimble"],
+    "verification_status": "reported",
+    "country_code": "nl"
+  },
+  {
+    "id": "2026-12-21-earendil-pi-roam-funding",
+    "slug": "earendil-raises-25m-seed-open-source-ai-agent-tools",
+    "headline": "Vienna-based Earendil raises $25M seed for open-source AI agent harness Pi and Pi Roam",
+    "published_at": "2026-12-21T17:00:00Z",
+    "category": "Funding",
+    "organization": ["Earendil", "Balderton Capital"],
+    "verification_status": "confirmed",
+    "country_code": "at"
+  },
+  {
+    "id": "2026-12-21-ksb-ai-omatic-acquisition",
+    "slug": "ksb-acquires-ai-omatic-predictive-maintenance",
+    "headline": "German industrial group KSB acquires Hamburg AI startup ai-omatic for predictive maintenance",
+    "published_at": "2026-12-21T11:23:00Z",
+    "category": "Acquisitions",
+    "organization": ["KSB", "ai-omatic solutions"],
+    "verification_status": "confirmed",
+    "country_code": "de"
+  },
+  {
     "id": "2026-12-28-microsoft-low-cost-agent-attacks",
     "slug": "microsoft-analysis-ai-agent-attacks-hit-financial-firms-for-30-dollars",
     "headline": "Microsoft analysis: AI agent attacks hit 25 financial firms in five days for about $30",
