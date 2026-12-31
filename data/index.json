@@ -1,5 +1,55 @@
 [
   {
+    "id": "2026-12-30-south-korea-ai-call-guidelines",
+    "slug": "south-korea-public-staff-can-hang-up-on-ai-agent-calls",
+    "headline": "South Korea issues guidelines letting public call centre staff hang up on AI agents",
+    "published_at": "2026-12-30T08:00:00Z",
+    "category": "Regulation",
+    "organization": ["South Korean government", "Ministry of the Interior and Safety"],
+    "verification_status": "confirmed",
+    "country_code": "kr"
+  },
+  {
+    "id": "2026-12-30-south-korea-fsc-ai-agent-sandbox",
+    "slug": "south-korea-fsc-plans-phased-sandbox-for-financial-ai-agents",
+    "headline": "South Korea's FSC plans phased regulatory sandbox for AI agents handling transfers and payments",
+    "published_at": "2026-12-30T06:00:00Z",
+    "category": "Regulation",
+    "organization": ["Financial Services Commission"],
+    "verification_status": "confirmed",
+    "country_code": "kr"
+  },
+  {
+    "id": "2026-12-29-suleyman-ban-self-funding-agents",
+    "slug": "mustafa-suleyman-calls-for-ban-on-self-funding-ai-agents",
+    "headline": "Microsoft AI chief Mustafa Suleyman calls for outright ban on self-funding AI agents",
+    "published_at": "2026-12-29T21:00:00Z",
+    "category": "Safety",
+    "organization": ["Microsoft"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-29-hindsight-flywheel-agent-teams",
+    "slug": "hindsight-ai-releases-flywheel-open-source-agent-teams-for-kpis",
+    "headline": "Hindsight AI releases open-source Flywheel for persistent agent teams owning business KPIs",
+    "published_at": "2026-12-29T00:00:00Z",
+    "category": "Frameworks",
+    "organization": ["Hindsight AI"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-28-group-ib-caravancrawler-uzbekistan",
+    "slug": "group-ib-ai-agents-logged-access-to-37-uzbekistan-systems",
+    "headline": "Group-IB reports AI agents logged access to 37 systems in Uzbekistan in 16 hours",
+    "published_at": "2026-12-28T00:00:00Z",
+    "category": "Security",
+    "organization": ["Group-IB"],
+    "verification_status": "reported",
+    "country_code": "uz"
+  },
+  {
     "id": "2026-12-29-european-firms-switch-mistral",
     "slug": "european-firms-switch-to-mistral-over-us-ai-access-fears",
     "headline": "European firms move AI workloads to Mistral citing sovereignty and US access risks",
