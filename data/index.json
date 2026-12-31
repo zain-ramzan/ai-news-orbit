@@ -1,5 +1,15 @@
 [
   {
+    "id": "2026-12-30-eu-ai-gigafactory-bids",
+    "slug": "eu-receives-five-bids-for-large-scale-ai-gigafactories",
+    "headline": "EU receives five bids for large-scale AI gigafactories from Germany, Italy, Spain and Portugal",
+    "published_at": "2026-12-30T20:30:00Z",
+    "category": "Infrastructure",
+    "organization": ["European Commission", "EuroHPC Joint Undertaking", "Domyn"],
+    "verification_status": "confirmed",
+    "country_code": "eu"
+  },
+  {
     "id": "2026-12-30-south-korea-ai-call-guidelines",
     "slug": "south-korea-public-staff-can-hang-up-on-ai-agent-calls",
     "headline": "South Korea issues guidelines letting public call centre staff hang up on AI agents",

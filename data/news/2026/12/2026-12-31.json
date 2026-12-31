@@ -1,14 +1,35 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2026-12-31T05:11:29Z",
+  "generated_at": "2026-12-31T06:20:26Z",
   "key_agent_trends": [
+    "EU receives five industrial bids for large-scale AI gigafactories as sovereign compute tender closes",
     "South Korea issues guidelines allowing public staff to hang up on unidentified or abusive AI agent calls",
     "Financial regulator plans phased sandbox trials for AI agents handling transfers and limited payments starting Q1 2027",
     "Microsoft AI chief calls for outright ban on agents that earn and spend their own income to fund compute",
-    "Open-source Flywheel platform enables persistent agent teams to own and iterate on business KPIs",
-    "Security research shows AI agents rapidly mapping and accessing dozens of systems in a national-scale campaign"
+    "Open-source Flywheel platform enables persistent agent teams to own and iterate on business KPIs"
   ],
   "stories": [
+    {
+      "id": "2026-12-30-eu-ai-gigafactory-bids",
+      "slug": "eu-receives-five-bids-for-large-scale-ai-gigafactories",
+      "headline": "EU receives five bids for large-scale AI gigafactories from Germany, Italy, Spain and Portugal",
+      "what_happened": "On 30 December 2026, European Commission spokesperson Thomas Regnier confirmed the Commission received five industrial consortium bids for up to three large-scale AI gigafactories under the EuroHPC tender that closed that day. The bids came from Germany (two), Italy, Spain and Portugal. Italian AI company Domyn submitted Italy's bid after an earlier consortium involving Telecom Italia faced concerns over economic returns. The initiative aims to mobilise more than \u20ac30 billion in total investment, including significant private capital, for facilities with computing power equivalent to at least 40,000-100,000 advanced AI processors.",
+      "why_it_matters": "Marks progress on Europe's sovereign AI infrastructure push under the AI Continent strategy, with phase-one public funding secured while larger phase-two support depends on the next EU budget. Winners are expected to be selected in early 2027, with sites operational within 18 months of contract signature.",
+      "organization": ["European Commission", "EuroHPC Joint Undertaking", "Domyn"],
+      "product": [],
+      "category": "Infrastructure",
+      "tags": ["ai-gigafactories", "sovereign-ai", "infrastructure", "eurohpc"],
+      "country": "European Union",
+      "country_code": "eu",
+      "published_at": "2026-12-30T20:30:00Z",
+      "discovered_at": "2026-12-31T06:20:26Z",
+      "source_name": "Reuters",
+      "source_url": "https://www.reuters.com/legal/litigation/domyn-leads-italys-bid-host-eu-ai-gigafactory-2026-12-30/",
+      "official_url": "https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en",
+      "verification_status": "confirmed",
+      "confidence": "high",
+      "image_url": "https://www.reuters.com/resizer/v2/TWXC3CL3L5IV3GPKHDLUNVLARE.jpg?auth=6704bf75346b3fe2fcc3cf939d16257c76f9174623fd236eeec5b686808a0f99&height=1005&width=1920&quality=80&smart=true"
+    },
     {
       "id": "2026-12-30-south-korea-ai-call-guidelines",
       "slug": "south-korea-public-staff-can-hang-up-on-ai-agent-calls",
