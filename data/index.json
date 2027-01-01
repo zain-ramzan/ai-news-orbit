@@ -1,5 +1,45 @@
 [
   {
+    "id": "2026-12-31-estha-local-mac-agents",
+    "slug": "estha-launches-local-ai-agents-for-confidential-mac-work",
+    "headline": "Estha launches local AI agents for confidential Mac work including PDF, translation and prototyping",
+    "published_at": "2026-12-31T05:42:00Z",
+    "category": "Products",
+    "organization": ["Estha"],
+    "verification_status": "confirmed",
+    "country_code": "sg"
+  },
+  {
+    "id": "2026-12-29-entrust-plainid-acquisition",
+    "slug": "entrust-acquires-plainid-for-agentic-trust-layer",
+    "headline": "Entrust acquires PlainID to build runtime authorization for AI agents",
+    "published_at": "2026-12-29T10:40:00Z",
+    "category": "Acquisitions",
+    "organization": ["Entrust", "PlainID"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-30-bytedance-ui-tars-cve",
+    "slug": "bytedance-ui-tars-mcp-critical-vulnerability-exploited-npm-unpatched",
+    "headline": "Critical ByteDance UI-TARS AI agent MCP vulnerability remains unpatched on npm and is being exploited",
+    "published_at": "2026-12-30T09:22:00Z",
+    "category": "Security",
+    "organization": ["ByteDance"],
+    "verification_status": "confirmed",
+    "country_code": "cn"
+  },
+  {
+    "id": "2026-12-30-moonshot-kimi-life-science-plugin",
+    "slug": "moonshot-launches-kimi-life-science-plugin-with-research-skills",
+    "headline": "Moonshot launches Kimi Life Science Plugin with 20 research skills and biomedical database connectors",
+    "published_at": "2026-12-30T03:33:00Z",
+    "category": "Products",
+    "organization": ["Moonshot AI"],
+    "verification_status": "confirmed",
+    "country_code": "cn"
+  },
+  {
     "id": "2026-12-30-eu-ai-gigafactory-bids",
     "slug": "eu-receives-five-bids-for-large-scale-ai-gigafactories",
     "headline": "EU receives five bids for large-scale AI gigafactories from Germany, Italy, Spain and Portugal",
