@@ -1,1 +1,52 @@
-PLACEHOLDER_INDEX
+[
+  {
+    "id": "2027-01-01-ny-raise-act-effective",
+    "slug": "new-york-raise-act-takes-effect-for-frontier-ai-developers",
+    "headline": "New York RAISE Act takes effect, requiring frontier AI developers to register and report critical safety incidents within 72 hours",
+    "published_at": "2027-01-01T00:00:00Z",
+    "category": "Regulation",
+    "organization": ["New York State", "Department of Financial Services", "DIGIT"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-31-testmu-embody-real-devices",
+    "slug": "testmu-ai-embody-gives-coding-agents-mcp-access-to-real-devices",
+    "headline": "TestMu AI’s Embody gives coding agents MCP access to real iPhones, Android devices, Macs and Linux desktops",
+    "published_at": "2026-12-31T13:00:00Z",
+    "category": "Computer Use",
+    "organization": ["TestMu AI"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-30-eu-ai-gigafactory-bids",
+    "slug": "eu-receives-five-bids-for-large-scale-ai-gigafactories",
+    "headline": "European Commission receives five bids for up to three large-scale AI Gigafactories from Germany, Italy, Spain and Portugal",
+    "published_at": "2026-12-30T20:00:00Z",
+    "category": "Infrastructure",
+    "organization": ["European Commission", "EuroHPC Joint Undertaking", "Domyn"],
+    "verification_status": "confirmed",
+    "country_code": "eu"
+  },
+  {
+    "id": "2026-12-30-cognizant-acquires-ohpen",
+    "slug": "cognizant-acquires-ohpen-for-ai-mortgage-utility-in-europe",
+    "headline": "Cognizant acquires Dutch Ohpen to launch AI-powered Mortgage Utility for European lenders, partners with Rabobank",
+    "published_at": "2026-12-30T19:00:00Z",
+    "category": "Acquisitions",
+    "organization": ["Cognizant", "Ohpen", "Rabobank"],
+    "verification_status": "reported",
+    "country_code": "nl"
+  },
+  {
+    "id": "2026-12-17-eu-scientific-panel-rsi",
+    "slug": "eu-ai-scientific-panel-publishes-opinion-on-rsi-and-rd-automation",
+    "headline": "EU AI Scientific Panel publishes opinion warning of risks from AI R&D automation and recursive self-improvement",
+    "published_at": "2026-12-17T00:00:00Z",
+    "category": "Safety",
+    "organization": ["EU AI Scientific Panel", "European Commission"],
+    "verification_status": "confirmed",
+    "country_code": "eu"
+  }
+]
