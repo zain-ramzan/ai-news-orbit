@@ -1,1 +1,52 @@
-PLACEHOLDER_DAILY
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T06:15:00Z",
+  "key_agent_trends": [
+    "State-level frontier AI safety laws begin enforcement, requiring registration, transparency reports and rapid incident reporting for the largest model developers",
+    "Hosted MCP sandboxes expand computer-use capabilities by giving coding agents on-demand access to real mobile devices, Macs and Linux environments",
+    "Privacy-focused local AI agents expand for confidential Mac workflows without cloud inference",
+    "Identity security firms acquire runtime authorization platforms to control AI agent actions at execution time",
+    "Critical unpatched vulnerabilities in open-source AI agent MCP servers continue to be exploited after source fixes fail to reach package registries"
+  ],
+  "stories": [
+    {
+      "id": "2027-01-01-ny-raise-act-effective",
+      "slug": "new-york-raise-act-takes-effect-for-frontier-ai-developers",
+      "headline": "New York RAISE Act takes effect, requiring frontier AI developers to register and report critical safety incidents within 72 hours",
+      "what_happened": "New York’s Responsible AI Safety and Education (RAISE) Act took effect on 1 January 2027. It applies to frontier models trained with more than 10^26 operations. All frontier developers must publish transparency reports and report critical safety incidents within 72 hours (24 hours for imminent risk of death or serious injury). Large frontier developers (over $500 million annual revenue including affiliates) must register with the state’s DIGIT office, publish a safety framework, and face penalties up to $1 million for a first violation and $3 million for subsequent ones.",
+      "why_it_matters": "Establishes one of the first enforceable state regimes for the largest AI model developers, creating compliance obligations around catastrophic-risk frameworks and incident reporting that will shape how frontier labs operate agents and models that touch New York.",
+      "organization": ["New York State", "Department of Financial Services", "DIGIT"],
+      "product": ["RAISE Act"],
+      "category": "Regulation",
+      "tags": ["regulation", "frontier-ai", "safety", "incident-reporting", "new-york"],
+      "country": "United States",
+      "country_code": "us",
+      "published_at": "2027-01-01T00:00:00Z",
+      "discovered_at": "2027-01-01T06:15:00Z",
+      "source_name": "Governor Kathy Hochul",
+      "source_url": "https://www.governor.ny.gov/news/governor-hochul-announces-new-policies-taking-effect-2027-protect-new-yorkers-against-online",
+      "verification_status": "confirmed",
+      "confidence": "high"
+    },
+    {
+      "id": "2026-12-31-testmu-embody-real-devices",
+      "slug": "testmu-ai-embody-gives-coding-agents-mcp-access-to-real-devices",
+      "headline": "TestMu AI’s Embody gives coding agents MCP access to real iPhones, Android devices, Macs and Linux desktops",
+      "what_happened": "TestMu AI (formerly LambdaTest) offers TestMu Embody, a hosted MCP server that lets AI coding and testing agents lease real iPhones, real Android phones, iOS simulators, Android emulators, macOS VMs and Linux desktops by the minute. Agents can inspect screens, act on UI elements, run commands, install apps and release environments, which are then wiped. InfoQ reported the service on 31 December 2026; it works with Claude Code, Codex, Cursor and other MCP clients.",
+      "why_it_matters": "Extends computer-use and coding-agent capabilities beyond local or browser sandboxes by providing on-demand real-device access, enabling agents to test mobile apps, hardware-specific behavior and cross-platform workflows without manual device farms.",
+      "organization": ["TestMu AI"],
+      "product": ["TestMu Embody"],
+      "category": "Computer Use",
+      "tags": ["mcp", "computer-use", "coding-agents", "real-devices", "sandbox"],
+      "country": "United States",
+      "country_code": "us",
+      "published_at": "2026-12-31T13:00:00Z",
+      "discovered_at": "2027-01-01T06:15:00Z",
+      "source_name": "InfoQ",
+      "source_url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/",
+      "official_url": "https://www.testmuai.com/embody/",
+      "verification_status": "confirmed",
+      "confidence": "high"
+    }
+  ]
+}
