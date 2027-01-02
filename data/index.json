@@ -1,5 +1,54 @@
 [
   {
+    "id": "2026-12-31-spacexsi-grok-5-beta",
+    "slug": "spacexsi-launches-grok-5-beta-for-coding-engineering",
+    "headline": "SpaceX Super Intelligence launches Grok 5 beta, a 1.8T-parameter looped transformer for coding and engineering",
+    "published_at": "2026-12-31T00:00:00Z",
+    "category": "Models",
+    "organization": ["SpaceX Super Intelligence", "SpaceXSI"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-31-river-ai-river-1-base",
+    "slug": "river-ai-open-sources-2-66t-parameter-river-1-base",
+    "headline": "River AI open-sources River-1-Base, a 2.66-trillion-parameter sparse MoE foundation model",
+    "published_at": "2026-12-31T00:00:00Z",
+    "category": "Open Source",
+    "organization": ["River AI"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2026-12-31-openai-codex-desktop-privacy-bug",
+    "slug": "openai-confirms-codex-desktop-sent-local-code-diffs-with-analytics-off",
+    "headline": "OpenAI confirms Codex desktop app bug sent local Git diffs to servers for months even with analytics off",
+    "published_at": "2026-12-31T00:00:00Z",
+    "category": "Security",
+    "organization": ["OpenAI"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2027-01-01-hermes-agent-1-1-3",
+    "slug": "nous-research-releases-hermes-agent-1-1-3-with-marketplace-agents",
+    "headline": "Nous Research releases Hermes Agent 1.1.3 with marketplace ready-made agents and local speech-to-text",
+    "published_at": "2027-01-01T19:26:00Z",
+    "category": "Products",
+    "organization": ["Nous Research"],
+    "verification_status": "confirmed",
+    "country_code": "us"
+  },
+  {
+    "id": "2027-01-01-bua-dive-v6",
+    "slug": "bua-dive-v6-improves-real-time-computer-use-agent",
+    "headline": "BUA Dive v6 releases with stronger real-time computer-use performance and reliability",
+    "published_at": "2027-01-01T00:00:00Z",
+    "category": "Computer Use",
+    "organization": ["BUA Dive"],
+    "verification_status": "confirmed"
+  },
+  {
     "id": "2027-01-01-ny-raise-act-effective",
     "slug": "new-york-raise-act-takes-effect-for-frontier-ai-developers",
     "headline": "New York RAISE Act takes effect, requiring frontier AI developers to register and report critical safety incidents within 72 hours",
